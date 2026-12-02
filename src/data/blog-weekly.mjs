@@ -316,7 +316,7 @@ export const WEEKLY_UPDATES = {};
 export const WEEKLY_UPDATED_PAGES = new Map([
   ['balers-recycling/vertical-balers/index.html', '2026-11-23'],
   ['balers-recycling/refurbished-balers/index.html', '2026-11-23'],
-  ['services/baler-service/index.html', '2026-11-30'],
+  ['services/baler-service/index.html', '2026-12-02'],
   ['brands/max-pak/index.html', '2026-11-23'],
   ['index.html', '2026-11-30'],
   ['blog/index.html', '2026-11-30'],
