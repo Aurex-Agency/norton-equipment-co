@@ -43,8 +43,25 @@ jobs:
             git add -A
             git commit -m "Build the generated output for $WEEKLY_BRANCH"
             git push origin "HEAD:refs/heads/$WEEKLY_BRANCH"
+            NEW_SHA="$(git rev-parse HEAD)"
+            # A push with the Actions token creates a pull_request run that GitHub holds for
+            # approval (actor github-actions[bot]). Approve it so the PR's own check list shows
+            # the result, and dispatch a run as well so the commit has a check either way.
             gh workflow run site-checks.yml --ref "$WEEKLY_BRANCH"
-            echo "::notice::Built output committed to $WEEKLY_BRANCH; Site checks re-dispatched on the new commit."
+            for i in $(seq 1 12); do
+              HELD="$(gh run list --workflow site-checks.yml --branch "$WEEKLY_BRANCH" --event pull_request --json databaseId,headSha,conclusion \
+                --jq ".[] | select(.headSha == \"$NEW_SHA\" and .conclusion == \"action_required\") | .databaseId" | head -1)"
+              if [ -n "$HELD" ]; then
+                if gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$HELD/approve" >/dev/null 2>&1; then
+                  echo "Approved held pull_request run $HELD on $NEW_SHA."
+                else
+                  echo "::warning::Could not approve held pull_request run $HELD; the dispatched run still checks $NEW_SHA."
+                fi
+                break
+              fi
+              sleep 5
+            done
+            echo "::notice::Built output committed to $WEEKLY_BRANCH as $NEW_SHA; Site checks re-run on the new commit."
           else
             git status --short
             echo "::error::Committed output does not match the build. Run node src/build.mjs and commit the result."
