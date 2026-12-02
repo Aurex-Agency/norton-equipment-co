@@ -15,6 +15,150 @@ const PRICE_NOTE = '<p><em>About these numbers:</em> they are planning ranges dr
 
 export const WEEKLY_POSTS = [
   // ------------------------------------------------------------------
+  // 2026-11-30: baler repair service call guide (backlog item 3; the
+  // baler repair / baler repair near me cluster had about 1,700
+  // impressions in 28 days at an average position of 40)
+  // ------------------------------------------------------------------
+  {
+    slug: 'baler-repair-service-call-guide',
+    title: 'Baler Repair Near Me: What a Service Call Involves, What Drives the Cost, and When to Replace',
+    seoTitle: 'Baler Repair Near Me: Service Call Costs & What to Expect | Norton',
+    metaDesc: 'What happens on a baler repair call, what drives the cost, the most common vertical and horizontal baler repairs, what to have ready, and when a rebuild or replacement makes more sense.',
+    date: '2026-11-30',
+    readMins: 10,
+    img: 'baler-service',
+    imgAlt: 'A finished paper bale on a pallet beside a commercial baler',
+    topic: 'Baler service',
+    excerpt: 'What a baler service call involves from the first phone call to the test cycle, what drives the bill, the repairs technicians see most, and how to decide between repair, rebuild, and replacement.',
+    answer: 'A baler repair call has five parts: you describe the symptom and the machine, the shop schedules a technician based on urgency, the technician locks out the baler and diagnoses it, the repair is made or quoted, and the machine is tested with every interlock working. The cost depends mostly on travel distance, diagnosis and labor time, parts, and whether the call is scheduled or an emergency. Hydraulic leaks, door and latch faults, switch and control failures, and worn wear parts are the most common repairs. When a repair approaches half the price of a reconditioned replacement, compare both.',
+    cta: {
+      title: 'Baler down or acting up?',
+      text: 'Tell Norton the make, model, and what the machine is doing. We service every brand of vertical, horizontal, and two-ram baler within about 100 miles of Memphis.',
+      intent: 'repair',
+      label: 'Request baler service',
+    },
+    related: [
+      { href: '/services/baler-service/', label: 'Baler service and repair' },
+      { href: '/services/preventive-maintenance/', label: 'Preventive maintenance' },
+      { href: '/services/equipment-refurbishment/', label: 'Equipment refurbishment' },
+      { href: '/services/equipment-evaluations/', label: 'Equipment evaluations' },
+      { href: '/balers-recycling/refurbished-balers/', label: 'Refurbished balers' },
+      { href: '/balers-recycling/used-balers/', label: 'Used balers' },
+      { href: '/balers-recycling/baling-wire/', label: 'Baling wire' },
+    ],
+    sourcesTitle: 'Further reading',
+    sourcesIntro: 'The manufacturer’s manual and your facility’s written procedures govern your machine. For the rules referenced in this guide:',
+    sources: [
+      { url: 'https://www.osha.gov/control-hazardous-energy', label: 'OSHA, control of hazardous energy (lockout/tagout, 29 CFR 1910.147)' },
+      { url: 'https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-O/section-1910.212', label: 'eCFR, 29 CFR 1910.212: general requirements for all machines (machine guarding)' },
+      { url: 'https://www.ecfr.gov/current/title-29/subtitle-A/chapter-V/subchapter-A/part-570/subpart-E/section-570.63', label: 'eCFR, 29 CFR 570.63: minors and paper balers and compactors' },
+      { url: 'https://maxpakbalers.com/', label: 'MAX-PAK balers (Norton is a factory-authorized MAX-PAK dealer)' },
+    ],
+    body: `<h2>Who this guide is for</h2>
+<p>Your baler stopped, slowed down, started leaking, or quit making a full bale, and cardboard is stacking up in the back room. You searched for baler repair near you and found a list of phone numbers. This guide explains what should happen once you call one of them: how a service call works, what drives the bill, which repairs are most common, what to have ready, and how to tell when a machine is worth fixing and when it is time to rebuild or replace it.</p>
+<p>Norton Equipment has repaired balers across Memphis, North Mississippi, and the Mid-South since 1997, from back-room 60 inch verticals to horizontal auto-tie and two-ram machines, on every major brand. What follows is how we run a call, but the questions apply to any service company you hire.</p>
+
+<h2>First, make the machine safe</h2>
+<p>Before anyone thinks about cost, stop using a baler that is leaking, making a new noise, faulting repeatedly, or behaving differently than it normally does. Press the emergency stop, keep people away, and tell your supervisor. Follow the manufacturer’s manual and your facility’s written procedures. Jams and repairs are handled only by an authorized person after the machine is locked out under OSHA’s lockout/tagout rule (29 CFR 1910.147). Nobody reaches into the chamber, climbs on the machine, or bypasses an interlock to get one more bale out of it. Workers under 18 may not operate or unload a baler under 29 CFR 570.63, and they should never be the ones trying to clear it.</p>
+<p>The <a href="/blog/cardboard-baler-safety-training-guide/">baler safety and operator training guide</a> covers lockout, training records, and the child labor rules in full. The <a href="/blog/commercial-baler-troubleshooting/">baler troubleshooting guide</a> lists the few checks an operator can safely make, such as confirming the doors are closed, the key switch is on, and the emergency stop is reset, before calling for service.</p>
+
+<h2>Who should repair your baler</h2>
+<p>The first question is not which company is closest. It is who is responsible for the machine.</p>
+${table('Who services the baler', ['Your situation', 'Who usually handles repairs', 'What to check'], [
+  ['You own the baler outright', 'Any qualified service company you choose', 'Your PM records and any shop warranty on a refurbished machine'],
+  ['Leased or supplied by your hauler or recycler', 'Usually the hauler or recycler, under your agreement', 'Read the agreement before calling anyone else; outside repairs can create disputes'],
+  ['New machine still under manufacturer warranty', 'The dealer or a service company the manufacturer authorizes', 'Warranty terms and who must perform covered work'],
+  ['Refurbished machine under a shop warranty', 'The shop that rebuilt it, for covered work', 'The written warranty terms and exclusions'],
+  ['On a preventive maintenance program', 'The company running the program', 'How fault calls and response are handled in the agreement'],
+])}
+<p>If you are not sure what your agreement says, a service company can help you read it. Norton works on machines owned by the business or leased from anyone other than the hauler that services them.</p>
+
+<h2>What happens on a baler service call</h2>
+<ol>
+<li><strong>The call.</strong> You describe the machine and the symptom. A good service desk asks for the make, model, and serial, what the baler is doing, when it started, any fault code or light, and whether the machine is completely down or still running poorly. The more specific you are, the more likely the technician arrives with the right parts.</li>
+<li><strong>Scheduling.</strong> A machine that is completely down with cardboard piling up is handled differently from a slow leak on a machine that still cycles. At Norton, emergency service is available at emergency rates, and response depends on urgency and technician availability. Scheduled repairs are booked around your operating hours.</li>
+<li><strong>Arrival and lockout.</strong> The technician talks with whoever saw the problem, then locks out the baler before opening panels or reaching any moving part.</li>
+<li><strong>Diagnosis.</strong> Hydraulic pressure and fluid, cylinder and seals, hoses and fittings, motor and starter, limit switches, interlocks, the key switch, and the control circuit are checked in a logical order. On horizontal balers the tier, wire feed, and conveyor controls are part of the picture.</li>
+<li><strong>Repair or quote.</strong> Many common faults are fixed on the first visit when the part is in stock. Larger jobs, such as a cylinder rebuild, a platen or door repair, or a part that has to be ordered, are quoted so you can approve the scope before the work.</li>
+<li><strong>Test and record.</strong> The baler is cycled with the chamber empty and doors closed, every interlock and the emergency stop are tested, and the work is written up. If the cause was a loading habit or a material change, the technician should say so; Norton can retrain operators during a service visit using the instructions for your machine.</li>
+</ol>
+
+<h2>What drives the cost of a baler repair</h2>
+<p>There is no honest flat price for a baler repair, because the same symptom can be a loose wire or a failed pump. What you can do is understand what the bill is made of and which parts of it you control.</p>
+${table('What drives the cost of a baler repair', ['Cost factor', 'What it means', 'How to keep it down'], [
+  ['Travel', 'Distance from the service company to your site, and the trip itself', 'Use a company based near you; Norton covers about 100 miles around Memphis from Byhalia'],
+  ['Diagnosis time', 'Time spent finding the cause before anything is fixed', 'Report the symptom, fault codes, and when it started; send photos taken from a safe position'],
+  ['Labor', 'Time to make the repair and test the machine', 'Clear access to the baler and the panel; have someone available who knows the machine'],
+  ['Parts', 'Hoses, seals, switches, valves, pumps, motors, or structural steel', 'Give the make, model, and serial so the right parts come on the first trip'],
+  ['Timing', 'Scheduled work versus emergency, after-hours, or weekend response', 'Report early signs before the machine stops; a slow leak is cheaper than a dead machine'],
+  ['Machine type', 'Horizontal auto-tie and two-ram balers have more systems than a vertical', 'Keep the manual and wiring diagrams with the machine'],
+  ['Condition and history', 'Neglected machines tend to need several repairs at once', 'Preventive maintenance and an operator checklist between visits'],
+])}
+<p>When you call for a price, expect the service company to explain its trip, labor, and emergency rates and to quote larger repairs before doing them. If you are buying or inheriting a machine and want to know what it will need, an <a href="/services/equipment-evaluations/">equipment evaluation</a> is quoted as a flat fee per machine and gives you a written condition report with repair prices before money moves.</p>
+
+<h2>The most common baler repairs</h2>
+<p>Most service calls trace back to a short list of wear items and failures. The table below shows what a technician typically finds. It is not a substitute for diagnosis, and none of it is a job for an operator.</p>
+${table('Common baler problems and what the repair usually involves', ['Symptom', 'Common causes', 'What the repair usually involves'], [
+  ['Will not start', 'Door not latched, interlock or key switch fault, tripped overload, blown fuse, control fault', 'Testing the safety circuit, switches, starter, and controls; replacing the failed component'],
+  ['Starts but will not finish a cycle', 'Limit switch out of adjustment or failed, low fluid, valve or pressure problem', 'Adjusting or replacing switches, checking fluid and pressure, valve repair'],
+  ['Ram slow or drifting', 'Worn pump, internal cylinder leak, contaminated or low fluid, relief valve', 'Pump or cylinder seal work, fluid and filter change, valve adjustment by the technician'],
+  ['Hydraulic leak', 'Worn hose, loose fitting, failed seal', 'Replacing hoses or fittings, resealing the cylinder, cleaning up and refilling'],
+  ['Door will not latch or close', 'Worn latch, sprung door, bent hinge, misadjusted switch', 'Latch and hinge repair, door straightening or rebuild in the shop'],
+  ['Loose or misshapen bales', 'Material change, wear, pressure loss, platen damage', 'Pressure and cylinder checks, platen and chamber repair, operator retraining'],
+  ['Wire breaks or will not tie', 'Wrong wire gauge or length, tier wear on horizontals', 'Matching wire to the machine, tier adjustment or parts'],
+  ['Keeps tripping or faulting', 'Overheating, electrical fault, failing motor or starter, switch wear', 'Electrical diagnosis, motor or starter repair, cooling checks'],
+])}
+<p>Two of those rows are often not repairs at all. Wire breaks usually trace to the wrong tie for the chamber, which the <a href="/balers-recycling/baling-wire/">baling wire page</a> helps match, and loose bales often follow a change in what is going into the machine. The <a href="/blog/commercial-baler-troubleshooting/">troubleshooting guide</a> walks through all ten common problems in more detail.</p>
+
+<h2>What to have ready before you call</h2>
+<ul>
+<li>Make, model, and serial number from the nameplate, and whether it is vertical, horizontal, or two-ram.</li>
+<li>What the baler is doing, in plain words: will not start, stops mid-cycle, slow, leaking, noisy, loose bales, will not tie or eject.</li>
+<li>When it started, and anything that changed: a storm or power outage, a new material, a new operator, a recent repair.</li>
+<li>Any fault light, code, or message on the panel.</li>
+<li>Photos or a short video taken from a safe position with the machine stopped. Do not open panels or enter the chamber to get them.</li>
+<li>Who owns the machine, and any warranty or service agreement.</li>
+<li>Site access: hours, dock or door to use, a contact on site, and whether the baler can be locked out during business hours.</li>
+</ul>
+<p>The same approach works for any equipment; our <a href="/blog/compactor-repair-request-checklist/">compactor repair request checklist</a> follows it step by step for compactors.</p>
+
+<h2>Repair, rebuild, or replace?</h2>
+<p>Balers are mostly thick steel and one or two hydraulic cylinders, so most of them are worth repairing for a long time. The decision changes when the steel itself is failing or when repairs start arriving in a cluster.</p>
+${table('Repair, rebuild, or replace a baler', ['Situation', 'Usually the better choice', 'Why'], [
+  ['One failed component on a sound machine', 'Repair', 'Hoses, switches, seals, and latches are routine wear items'],
+  ['Repeated hydraulic and door repairs, sound chamber', 'Rebuild', 'A <a href="/services/equipment-refurbishment/">refurbishment</a> resets the hydraulics, doors, and controls at a fraction of replacement cost'],
+  ['Cracked chamber, failed platen, or a quote near half the price of a reconditioned machine', 'Compare repair with a refurbished replacement', 'At that point a rebuilt machine with a shop warranty may cost about the same as the repair'],
+  ['Machine too small for current volume', 'Replace with the right size', 'A repaired baler that cannot keep up is still the wrong baler'],
+])}
+<p>Norton’s rule of thumb is that when repair costs approach about half the price of a reconditioned replacement, we tell you and show you both numbers. A <a href="/balers-recycling/refurbished-balers/">refurbished baler</a> from our Byhalia shop costs roughly half the cost of new and carries a shop warranty. A <a href="/balers-recycling/used-balers/">used baler</a> costs less but is sold as-is with no warranty. For current price ranges by size, see <a href="/blog/how-much-does-a-baler-cost/">how much a cardboard baler costs</a>; if the volume question is the real issue, the <a href="/blog/vertical-baler-buyers-guide/">vertical baler buyer’s guide</a> and <a href="/blog/horizontal-baler-guide/">horizontal baler guide</a> cover sizing. The <a href="/blog/used-vs-refurbished-balers/">used versus refurbished guide</a> lists what to inspect on any replacement.</p>
+
+<h2>How to choose a baler repair company near you</h2>
+<ul>
+<li><strong>Do they work on your brand?</strong> Most independent shops service every major make. Ask anyway, and ask whether they stock common parts for it.</li>
+<li><strong>How far away are they?</strong> Distance affects the trip charge and how quickly a technician can return if a part has to be ordered.</li>
+<li><strong>Can they repair steel?</strong> Doors, platens, and chambers wear. A company with its own fabrication shop can repair them instead of only quoting replacements.</li>
+<li><strong>How do they handle emergencies?</strong> Ask how emergency calls are prioritized and what the emergency rates are, in writing.</li>
+<li><strong>Will they quote before larger work?</strong> You should approve the scope and price of anything beyond a routine repair.</li>
+<li><strong>Do they test every interlock and leave a record?</strong> A repair is not finished until the safety circuit has been tested and the work is documented.</li>
+<li><strong>Do they offer preventive maintenance?</strong> The company that fixes your machine should be able to keep it from breaking the same way again.</li>
+</ul>
+<p>Norton services every major brand, including MAX-PAK, Harris American, Marathon, PTR, BACE, Cram-A-Lot, and International Baler, and is a factory-authorized dealer for <a href="/brands/max-pak/">MAX-PAK</a>. Our fabrication shop in Byhalia repairs doors, platens, and chambers in-house, and we sell parts to customers whose own technicians do the work.</p>
+
+<h2>Fewer repair calls: preventive maintenance</h2>
+<p>Most baler failures announce themselves first: a weeping hose, a slower ram, a door that needs a shove to latch. A <a href="/services/preventive-maintenance/">preventive maintenance program</a> puts a technician on the machine on a schedule to check the hydraulics, doors, switches, interlocks, and structure and to document what is wearing. Between visits, operators can use the <a href="/blog/commercial-baler-maintenance-checklist/">baler maintenance checklist</a> to record what they notice without touching anything they should not. The hypothetical payback example in the baler cost guide budgets about $100 a month, averaged, for preventive maintenance on a 60 inch baler; your own proposal depends on the machine, the duty, and the visit frequency. That is usually far less than one emergency call and a week of cardboard on the floor.</p>
+<p>If your baler needs attention now, call <a href="tel:+16628387900">(662) 838-7900</a> or <a href="/request-a-quote/?interest=repair">request baler service online</a>. Tell us the make, model, and what it is doing, and we will tell you how we would approach it. Read more about Norton’s <a href="/services/baler-service/">baler service and repair</a>.</p>`,
+    faqs: [
+      { q: 'How much does a baler repair cost?', a: 'It depends on travel distance, how long diagnosis takes, labor, parts, and whether the call is scheduled or an emergency. A hose or switch replacement is a small job; a cylinder rebuild or chamber repair is a larger one that should be quoted before the work. Ask the service company to explain its trip, labor, and emergency rates up front.' },
+      { q: 'How quickly can a technician get to a down baler?', a: 'It depends on the company, your distance from them, and their schedule. At Norton, emergency service is available at emergency rates, and response depends on urgency and technician availability. Tell us the machine is completely down when you call (662) 838-7900.' },
+      { q: 'Who repairs a baler my hauler or recycler supplied?', a: 'Usually the hauler or recycler, under your agreement. Read the agreement before calling another company, because outside repairs on equipment you do not own can create disputes. If you own the machine, or lease it from someone other than the company that services it, you can choose any qualified service company.' },
+      { q: 'Can I fix a baler myself?', a: 'Operators can make the safe checks in the manual, such as confirming the doors are closed, the key switch is on, and the emergency stop is reset. Repairs, adjustments, and clearing jams are for an authorized, trained person after the machine is locked out under OSHA 29 CFR 1910.147. Never reach into the chamber or bypass an interlock.' },
+      { q: 'What information should I give the service company?', a: 'The make, model, and serial number, what the baler is doing, when it started, any fault code, photos taken from a safe position with the machine stopped, who owns the machine, and when and how the technician can get to it.' },
+      { q: 'Is an old baler worth repairing?', a: 'Often yes, because balers are mostly steel. When a repair approaches about half the price of a reconditioned replacement, compare both. A Norton refurbished baler costs roughly half the cost of new and carries a shop warranty; a used baler costs less but is sold as-is with no warranty.' },
+      { q: 'Do you repair every brand of baler?', a: 'Norton services vertical, horizontal, and two-ram balers from every major brand, including MAX-PAK, Harris American, Marathon, PTR, BACE, Cram-A-Lot, and International Baler, within about 100 miles of Memphis. Norton is a factory-authorized dealer for MAX-PAK.' },
+      { q: 'How do I avoid emergency baler repairs?', a: 'Put the machine on a preventive maintenance schedule, have operators record leaks, noises, and slow cycles on a checklist, use the right baling wire, and report changes early. A slow leak or a door that needs a push is cheaper to fix before the machine stops.' },
+    ],
+  },
+  // ------------------------------------------------------------------
   // 2026-11-23: vertical baler buyer's guide (backlog item 1)
   // ------------------------------------------------------------------
   {
@@ -172,8 +316,11 @@ export const WEEKLY_UPDATES = {};
 export const WEEKLY_UPDATED_PAGES = new Map([
   ['balers-recycling/vertical-balers/index.html', '2026-11-23'],
   ['balers-recycling/refurbished-balers/index.html', '2026-11-23'],
-  ['services/baler-service/index.html', '2026-11-23'],
+  ['services/baler-service/index.html', '2026-11-30'],
   ['brands/max-pak/index.html', '2026-11-23'],
-  ['index.html', '2026-11-23'],
-  ['blog/index.html', '2026-11-23'],
+  ['index.html', '2026-11-30'],
+  ['blog/index.html', '2026-11-30'],
+  ['services/index.html', '2026-11-30'],
+  ['balers-recycling/used-balers/index.html', '2026-11-30'],
+  ['trash-compactors/stationary/index.html', '2026-11-30'],
 ]);
