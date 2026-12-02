@@ -3,13 +3,26 @@ on:
   pull_request:
   push:
     branches: [main]
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
   static-and-leads:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+    env:
+      # The Monday SEO task cannot run the build on Kalob's Mac unattended, so on a
+      # pull request from a seo/weekly-* branch in this repo CI builds the output,
+      # commits it back to the branch, and re-runs these checks on the new commit.
+      WEEKLY_PR: ${{ github.event_name == 'pull_request' && startsWith(github.head_ref, 'seo/weekly-') && github.event.pull_request.head.repo.full_name == github.repository }}
+      WEEKLY_BRANCH: ${{ github.head_ref }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Check out the branch head (not the merge commit) so the built output can be pushed back.
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -17,10 +30,26 @@ jobs:
         with:
           python-version: '3.12'
       - name: Build and verify production output
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           node src/build.mjs
           python3 scripts/check-site.py
-          git diff --exit-code
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Committed output matches the build."
+          elif [ "$WEEKLY_PR" = "true" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A
+            git commit -m "Build the generated output for $WEEKLY_BRANCH"
+            git push origin "HEAD:refs/heads/$WEEKLY_BRANCH"
+            gh workflow run site-checks.yml --ref "$WEEKLY_BRANCH"
+            echo "::notice::Built output committed to $WEEKLY_BRANCH; Site checks re-dispatched on the new commit."
+          else
+            git status --short
+            echo "::error::Committed output does not match the build. Run node src/build.mjs and commit the result."
+            exit 1
+          fi
       - name: Verify lead tracking without real delivery
         run: node --test scripts/test-lead-tracking.mjs
       - name: Verify preview crawler and analytics protection

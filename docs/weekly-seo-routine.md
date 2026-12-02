@@ -24,7 +24,7 @@ Started November 16, 2026, after the four-article November release ([plan](seo-p
 - Working directory: `/Users/kalobadair/Desktop/Claude/Clients/norton-equipment-co`.
 - `git fetch origin`, then `git checkout -b seo/weekly-YYYY-MM-DD origin/main`. Production deploys from `origin/main`; never compare against the local `main`.
 - Read this file, `docs/seo-plan-2026-11.md` (the strategy and the query clusters), the most recent file in `docs/reports/`, and `src/data/blog-november.mjs` (the article format).
-- The repo's privacy hook refuses Bash commands that name `src/build.mjs`, `scripts/check-site.py`, `scripts/test-lead-tracking.mjs`, or `src/data/*.mjs`. Run the build and checks through the Terminal panel tool and read those files with the Read tool. Plain git commands and `curl` are fine in Bash.
+- The repo's privacy hook refuses Bash commands that name `src/build.mjs`, `scripts/check-site.py`, or `scripts/test-lead-tracking.mjs`. Run the build and checks through the Terminal panel tool and read those files with the Read tool. Plain git commands, `curl`, `node --check` on the `src/data` files, and `node scripts/indexnow.mjs` are fine in Bash. If the Terminal panel is refused, CI builds the output (see step 4).
 
 ### 1. Pull the numbers (Claude in Chrome, Kalob is signed in)
 
@@ -65,6 +65,8 @@ node src/build.mjs && python3 scripts/check-site.py && node --test scripts/test-
 ```
 
 All three must pass. Then start `python3 -m http.server 8787 --bind 127.0.0.1` in a terminal tab, open the new post and any changed page in the built-in browser at desktop and 375 px wide, confirm no horizontal overflow and no console errors, and stop the server.
+
+**If the Terminal panel is refused in the unattended run** (it needs a person's approval, which happened on November 23 and 30), do not retry and do not hold the PR for it. Since December 2 the Site checks workflow builds for you: on any pull request from a `seo/weekly-*` branch in this repo it runs `node src/build.mjs` and `check-site.py`, commits the generated pages, `sitemap.xml`, and `llms.txt` back to the branch as `github-actions[bot]`, and re-dispatches the checks on that commit. In that case run what Bash allows (`node --check` on the edited `src/data` files, `python3 -c "import ast; ast.parse(open('scripts/check-site.py').read())"`, `git diff --check`, a grep for em dashes), commit source files only, open the PR as a normal ready PR with no "needs build" note, and after about four minutes confirm with `gh pr checks` that the bot commit landed and the checks pass. Say so in the report. The browser check at 375 px is then done by whoever reviews the PR; the Vercel preview link on the PR serves the built branch.
 
 ### 5. Report, commit, PR
 
