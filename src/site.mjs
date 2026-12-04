@@ -41,6 +41,9 @@ export const SITE = {
   // Google Analytics 4 measurement ID (client-supplied 8/4). Emitted in the
   // head of every page; set to null to remove analytics site-wide.
   analyticsId: 'G-MJV5ZSNM0L',
+  // Fathom Analytics site ID (client-supplied 12/4/2026). Emitted alongside the
+  // Google tag on production builds only; set to null to remove it.
+  fathomSiteId: 'HNEGYBXB',
   // Google Search Console HTML-tag verification. Paste the content value from
   // Search Console > Add property > HTML tag. Leave null if verifying by DNS.
   searchConsoleToken: null,

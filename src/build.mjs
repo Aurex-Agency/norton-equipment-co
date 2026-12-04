@@ -581,6 +581,9 @@ ${SITE.analyticsId && !DRAFT ? `<!-- Google tag (gtag.js). Queued now, library f
   });
   })();
 </script>` : ''}
+${SITE.fathomSiteId && !DRAFT ? `<!-- Fathom - beautiful, simple website analytics -->
+<script src="https://cdn.usefathom.com/script.js" data-site="${SITE.fathomSiteId}" defer></script>
+<!-- / Fathom -->` : ''}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 ${DRAFT || path === '/404.html' ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="max-image-preview:large">'}
