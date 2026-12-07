@@ -15,6 +15,178 @@ const PRICE_NOTE = '<p><em>About these numbers:</em> they are planning ranges dr
 
 export const WEEKLY_POSTS = [
   // ------------------------------------------------------------------
+  // 2026-12-07: two-ram baler buyer's guide (backlog item 11; two ram
+  // baler / 2 ram baler / two ram balers / 2 ram balers had about 90
+  // impressions in 7 days at positions 33 to 54, and the horizontal
+  // guide that covers two-ram as one section is now indexed)
+  // ------------------------------------------------------------------
+  {
+    slug: 'two-ram-baler-guide',
+    title: 'Two-Ram Baler Buyer’s Guide: How It Works, What It Bales, and When It Beats an Auto-Tie',
+    seoTitle: 'Two-Ram Baler Guide: How It Works, Materials & Sizing | Norton',
+    metaDesc: 'How a two-ram baler works, which materials it handles, how it compares with closed-door and auto-tie horizontal balers, what it needs from your building, and what to inspect on a used one.',
+    date: '2026-12-07',
+    readMins: 10,
+    img: 'n-two-ram',
+    imgAlt: 'Baling equipment and forklifts on the floor of a large warehouse',
+    topic: 'Two-ram balers',
+    excerpt: 'How a two-ram baler makes and ejects a bale, the materials it is built for, a side-by-side with closed-door and auto-tie horizontals, site requirements, and a used-machine inspection list.',
+    answer: 'A two-ram baler uses one hydraulic ram to compress material in a closed chamber and a second ram to push the finished bale out sideways through an automatic tier. Because every bale is made and cleared on its own, the machine can change materials between bales and hold density on springy material such as plastic bottles and film. It suits recyclers and plants that bale several commodities. A site that bales only cardboard, all shift, is usually better served by an open-end auto-tie horizontal baler.',
+    cta: {
+      title: 'Scope a two-ram baler around your materials.',
+      text: 'Bring the list of materials you bale, the peak rate for each, your floor plan, and your buyers’ bale requirements. Norton will compare a two-ram system with an auto-tie horizontal and quote new and refurbished options with installation included.',
+      intent: 'baler',
+      label: 'Discuss a two-ram baler project',
+    },
+    related: [
+      { href: '/balers-recycling/two-ram-balers/', label: 'Two-ram balers' },
+      { href: '/balers-recycling/horizontal-balers/', label: 'Horizontal balers' },
+      { href: '/balers-recycling/specialty-balers/', label: 'Specialty balers' },
+      { href: '/balers-recycling/refurbished-balers/', label: 'Refurbished balers' },
+      { href: '/balers-recycling/baling-wire/', label: 'Baling wire' },
+      { href: '/services/rigging/', label: 'Machinery rigging' },
+      { href: '/services/equipment-evaluations/', label: 'Pre-purchase evaluations' },
+    ],
+    sourcesTitle: 'Further reading',
+    sourcesIntro: 'Manufacturer specifications govern the machine you are quoted, and the manual and your written procedures govern how it is run. For background and the rules referenced in this guide:',
+    sources: [
+      { url: 'https://maxpakbalers.com/', label: 'MAX-PAK balers (Norton is a factory-authorized MAX-PAK dealer)' },
+      { url: 'https://www.recyclingtoday.com/', label: 'Recycling Today, equipment and commodity market coverage' },
+      { url: 'https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling', label: 'U.S. EPA, Facts and figures about materials, waste and recycling' },
+      { url: 'https://www.osha.gov/control-hazardous-energy', label: 'OSHA, control of hazardous energy (lockout/tagout, 29 CFR 1910.147)' },
+      { url: 'https://www.ecfr.gov/current/title-29/subtitle-B/chapter-XVII/part-1910/subpart-O/section-1910.212', label: 'eCFR, 29 CFR 1910.212: general requirements for all machines (machine guarding)' },
+    ],
+    body: `<h2>Who this guide is for</h2>
+<p>You run a recycling operation, a material recovery facility, a distribution center, or a plant that produces more than one recyclable material, and you are deciding what kind of horizontal baler the line should be built around.</p>
+<p>This guide explains how a two-ram baler works, what it does better than a single-ram machine, where it is the wrong choice, what it needs from your building, and what to look at on a used one. Norton sells, installs, and services <a href="/balers-recycling/two-ram-balers/">two-ram balers</a> across the Mid-South and has worked on balers of every type since 1997. Two-ram systems are ordered and built to the job, so nothing here replaces the manufacturer’s specification for the machine you are quoted.</p>
+
+<h2>How a two-ram baler works</h2>
+<p>The name describes the design. A two-ram baler has two hydraulic cylinders set at a right angle to each other, and each one has a single job.</p>
+<ol>
+<li><strong>Feed.</strong> Material drops into a large open hopper above the chamber, almost always from an inclined conveyor.</li>
+<li><strong>Compress.</strong> The main ram, sometimes called the gathering ram, pushes each charge of material forward into a closed bale chamber and compresses it against a fixed steel wall. It repeats until the chamber holds a full bale at the pressure set for that material.</li>
+<li><strong>Eject and tie.</strong> The second ram, the ejector, pushes the finished bale out of the chamber sideways. As the bale passes through the exit, an automatic tier wraps and secures it with wire.</li>
+<li><strong>Reset.</strong> The ejector retracts, the chamber is empty, and the main ram starts the next bale.</li>
+</ol>
+<p>Compare that with a single-ram <a href="/balers-recycling/horizontal-balers/">horizontal baler</a>. A closed-door machine compresses against a door that the operator opens to tie and eject each bale by hand. An open-end auto-tie machine has no door at all: the ram compresses each charge against the bales already in the chamber, and friction in a long, tapered extrusion channel supplies the resistance that creates density. That design is very fast on cardboard and paper, but the bale in progress always depends on the bales ahead of it.</p>
+<p>In a two-ram, the bale is made against a fixed wall and then leaves completely. Three practical things follow from that:</p>
+<ul>
+<li><strong>Clean changeovers.</strong> The chamber is empty after every bale, so the next bale can be a different material. There is no partial bale of the old material to push through first.</li>
+<li><strong>Density that does not depend on friction.</strong> Springy materials such as plastic bottles and film push back and slide. A closed chamber holds them under pressure until the bale is tied.</li>
+<li><strong>A wide feed opening.</strong> Two-ram hoppers and chambers are large, so bulky material falls in without bridging as easily, and many applications need no shredding or pre-conditioning ahead of the baler. Confirm that for your material with the manufacturer.</li>
+</ul>
+
+<h2>Two-ram, auto-tie, or closed-door: the comparison</h2>
+<p>All three are horizontal balers. They solve different problems, and the <a href="/blog/horizontal-baler-guide/">horizontal baler buyer’s guide</a> covers the single-ram designs in detail. This table puts the two-ram beside them.</p>
+${table('Two-ram balers compared with single-ram horizontal balers', ['Factor', 'Closed-door horizontal', 'Open-end auto-tie horizontal', 'Two-ram'], [
+  ['How the bale is made', 'Against a closed door; tied by hand', 'Against the previous bales in an extrusion channel; tied automatically', 'Against a fixed wall in a closed chamber; ejected sideways and tied automatically'],
+  ['Best material', 'Cardboard and paper at moderate volume', 'Cardboard and paper, continuously, at high volume', 'Several materials, including plastics, film, cans, and non-ferrous metal, plus cardboard and paper'],
+  ['Changing materials', 'Possible between bales, with manual tying', 'Slow; the chamber holds material from the last grade', 'Built for it; the chamber clears after every bale'],
+  ['Typical cardboard bale', 'About 800 to 1,200 pounds', 'About 1,000 to 1,800 pounds', 'About 1,200 to 2,000 pounds or more'],
+  ['Labor at the machine', 'An operator ties every bale', 'Minimal; fed by conveyor', 'Minimal; fed by conveyor, with an operator selecting the material'],
+  ['Footprint', 'The smallest of the three', 'A long, straight line', 'An L shape: bales exit at a right angle to the feed'],
+  ['Relative price', 'Lowest; from about $30,000 new', 'Higher; scales with throughput and the conveyor', 'The largest investment in the category; quoted as a system'],
+  ['Who buys it', 'Operations that have outgrown a 72 inch vertical', 'Distribution centers, printers, box plants, and paper recyclers', 'Recyclers, material recovery facilities, and plants with several recyclable streams'],
+])}
+${PRICE_NOTE}
+<p>The short version: if nearly everything you bale is cardboard or paper and it arrives all shift, an open-end auto-tie is usually the faster and less expensive machine. If you bale several materials, or the main material is one that a single-ram machine struggles to hold, the two-ram earns its price. The <a href="/blog/how-much-does-a-baler-cost/">baler cost guide</a> shows where each class sits.</p>
+
+<h2>What a two-ram baler bales</h2>
+<p>A two-ram is often described as a multi-material baler. That is accurate, with conditions. The machine has to be specified for the hardest material on your list, and the tie pattern, pressure, and bale length are set for each material.</p>
+${table('Common two-ram baler materials and what to confirm', ['Material', 'Why a two-ram suits it', 'Confirm before ordering'], [
+  ['Old corrugated cardboard (OCC)', 'Makes dense, uniform bales that load a trailer to weight', 'Whether cardboard volume alone would justify an auto-tie instead'],
+  ['Mixed paper, office paper, newsprint', 'Dense bales and quick changes between grades', 'Your buyer’s grade definitions and limits on contamination'],
+  ['PET and HDPE bottles and containers', 'Holds springy material under pressure until it is tied', 'Whether containers must be perforated or drained first, and the number of ties per bale'],
+  ['Plastic film and stretch wrap', 'A closed chamber contains material that slides and expands', 'Feed method, since film wraps around conveyors and shafts, and the tie pattern'],
+  ['Aluminum cans and non-ferrous metal', 'High pressing force and a heavy chamber', 'That the model, liners, and wear package are rated for metal'],
+])}
+<p>Three cautions. First, a baler is not a sorter. Buyers pay for clean, single-grade bales, so the sorting and storage ahead of the baler matter as much as the machine. Second, liquids, sealed or pressurized containers, batteries, and hazardous materials do not belong in any baler; follow the manual and your written procedures. Third, foam, textiles, and other unusual materials may call for a different machine entirely, which is what our <a href="/balers-recycling/specialty-balers/">specialty balers</a> page covers.</p>
+
+<h2>When a two-ram baler is the right machine</h2>
+<ul>
+<li>You bale <strong>three or more materials</strong> on the same line, or expect to within the life of the machine.</li>
+<li>Your main material is <strong>plastic containers, film, or cans</strong> rather than cardboard.</li>
+<li>Your buyers want <strong>export or mill-density bales</strong> in a consistent size, and pay for them.</li>
+<li>Your feed is <strong>bulky</strong> and bridges in a smaller hopper.</li>
+<li>You have the <strong>volume and the building</strong> for a conveyor-fed line with bale storage and trailer loading.</li>
+</ul>
+<p>And when it is not:</p>
+<ul>
+<li>Nearly all of your material is cardboard. An auto-tie horizontal is usually the better tool, and below roughly 15 to 20 tons of cardboard a month a high-density vertical often costs less to own.</li>
+<li>You have no room for the L-shaped footprint, the conveyor, and bale handling.</li>
+<li>You do not have, and cannot economically get, three-phase power at the location.</li>
+<li>You have no buyer lined up for the additional materials. Ask first; the <a href="/blog/recycler-requirements-before-buying-baler/">recycler requirements guide</a> lists the questions.</li>
+</ul>
+<p><strong>A hypothetical example:</strong> a regional recycler receives cardboard all day, plus PET bottles, HDPE jugs, and aluminum cans that each fill a bunker every few days. With a two-ram, the operator runs cardboard most of the shift, then clears each bunker in turn by selecting that material at the control panel, and every bale that comes out is a single grade. With one auto-tie machine, each change would mean pushing the previous material out of the chamber first. This example is illustrative and is not a Norton customer result.</p>
+
+<h2>Sizing a two-ram baler</h2>
+<p>Size the machine from the material, not from the catalog.</p>
+<ol>
+<li><strong>List every material and its peak rate.</strong> Pounds or tons per hour during the busiest period, for each one. Weekly averages hide the bottleneck.</li>
+<li><strong>Find the hardest material.</strong> The material that needs the most force or wears the machine fastest sets the cylinder size, structure, and liner package.</li>
+<li><strong>Get the bale specification from each buyer.</strong> Target weight, dimensions, and tie requirements. The <a href="/cardboard-bale-weight/">cardboard bale weight guide</a> shows typical weights by machine type.</li>
+<li><strong>Plan the feed and the storage.</strong> A conveyor sized to the peak rate, bunkers or floor space to hold each material until there is enough for a run, and room for finished bales by grade.</li>
+<li><strong>Add headroom.</strong> A two-ram is a long-lived capital purchase. Specify for the volume you expect several years out.</li>
+</ol>
+<p>If you are still deciding between a vertical, a single-ram horizontal, and a two-ram, the <a href="/how-to-choose-the-right-baler/">baler sizing guide</a> and its worksheet turn peak volume into a throughput requirement.</p>
+
+<h2>What a two-ram baler needs from your building</h2>
+${table('Site requirements for a two-ram baler line', ['Requirement', 'What to confirm', 'Why it matters'], [
+  ['Floor space', 'The L-shaped machine, the conveyor, bunkers, bale exit, bale storage, forklift aisles, and service access on every side', 'Bales leave at a right angle to the feed, so the layout is wider than a straight auto-tie line'],
+  ['Floor and pit', 'A slab rated for the machine and stacked bales; a formed pit if the conveyor is pit-fed', 'Horizontal balers commonly weigh 15,000 to 40,000 pounds, and two-ram machines more'],
+  ['Power', 'Three-phase service sized to the power unit, commonly 460 volt, with a disconnect at the machine', 'Large balers can draw well over 50 horsepower across their motors'],
+  ['Ceiling height', 'Hopper height plus the conveyor discharge above it', 'The chamber is loaded from above, so the line is taller than a closed-door machine'],
+  ['Bale handling', 'A forklift rated for the heaviest bale, with the right attachment, and a clear path to the trailer', 'A 2,000 pound bale is beyond many warehouse forklifts once the load center is counted'],
+  ['Delivery and setting', 'Truck access, door openings, and crane or heavy forklift access to the final position', 'The machine arrives in large sections and is set, leveled, and anchored by a rigging crew'],
+])}
+<p>Norton’s <a href="/services/rigging/">rigging</a> and <a href="/services/equipment-logistics/">installation</a> crews handle delivery, setting, and recommissioning, including relocating systems we did not originally install. Use the manufacturer’s drawings for final foundation, power, and clearance requirements.</p>
+
+<h2>Wire, tying, and bale quality</h2>
+<p>A two-ram ties each bale as it is ejected. The tier feeds wire from boxes or stems around the bale and twists it closed, and the number of wires is normally set by material: fewer on cardboard, more on plastics that push back against the ties.</p>
+<p>The tier is the most maintenance-intensive part of any automatic baler, and wire is the most common cause of tier faults. Use the gauge and finish the tier is built for, keep it dry, and buy consistent wire. Norton delivers boxed and stem <a href="/balers-recycling/baling-wire/">baling wire</a> across the Mid-South; call with the machine make and model so the wire matches the tier.</p>
+
+<h2>New, refurbished, or used</h2>
+<p>Two-ram balers are heavy steel, large cylinders, and a hydraulic power unit, all of which can be rebuilt. That makes a reconditioned machine a real option when the lead time or the price of a new one does not fit. The <a href="/blog/used-vs-refurbished-balers/">used versus refurbished guide</a> explains the difference. A <a href="/balers-recycling/refurbished-balers/">refurbished baler</a> has been rebuilt and tested in Norton’s Byhalia shop, costs roughly half the cost of new, and carries a shop warranty with written terms. A <a href="/balers-recycling/used-balers/">used baler</a> is inspected and described but not rebuilt, and is sold as-is with no warranty. Availability in this class changes, so ask what is current rather than assuming a machine is in stock.</p>
+<p>On any used two-ram, inspect or have a <a href="/services/equipment-evaluations/">Norton evaluation</a> report on:</p>
+<ul>
+<li>Chamber floor, side, and wall liners, and both ram faces, for wear, gouging, and gaps where material can pack.</li>
+<li>Main and ejector cylinders: rod condition, seal leakage, and mount welds.</li>
+<li>Hydraulic power unit: pump noise, fluid condition, cooling, filtration, hose age, and whether pressures hold at specification.</li>
+<li>The automatic tier: wire guides, twister or knotter wear, and the fault history.</li>
+<li>Controls: the age of the PLC and operator panel, material presets, photo eyes, limit switches, emergency stops, and the interlocks on every access door and gate.</li>
+<li>Structure: cracks at cylinder mounts, the chamber wall the bale is pressed against, the hopper, and the frame.</li>
+<li>What the machine baled. A machine that ran metal or glass-contaminated material wears differently from one that ran paper.</li>
+<li>Hours, cycle counts, and maintenance records, where they exist.</li>
+</ul>
+<p>Test a used machine only as its manual allows, with guards and interlocks in place.</p>
+
+<h2>Safety and maintenance on a two-ram line</h2>
+<p>A two-ram line combines a large baler, a conveyor, and forklift traffic. Follow the manufacturer’s manual and your facility’s written procedures. OSHA’s lockout/tagout rule (29 CFR 1910.147) governs clearing jams, cleaning, and maintenance, and its machine guarding rule (29 CFR 1910.212) applies to the baler and the conveyor. ANSI Z245.5 is the voluntary national standard that manufacturers build balers to. Nobody enters the hopper or chamber, reaches past a guard, rides a conveyor, or bypasses an interlock, and a jam is cleared only by an authorized person after the equipment is locked out. Workers under 18 may not operate or unload a baler under 29 CFR 570.63. The <a href="/blog/cardboard-baler-safety-training-guide/">baler safety and operator training guide</a> covers training and records.</p>
+<p>Maintenance follows the manual: hydraulic fluid and filtration, cooling, hoses, liner and wear plate inspection, tier service, and a function test of every emergency stop and interlock. A <a href="/services/preventive-maintenance/">preventive maintenance program</a> puts that on a schedule, and the <a href="/blog/commercial-baler-maintenance-checklist/">baler maintenance checklist</a> gives operators a way to record what they notice between visits. When the line is down, the <a href="/blog/baler-repair-service-call-guide/">baler repair guide</a> explains what a service call involves. Norton’s <a href="/services/baler-service/">baler service</a> technicians work on two-ram machines from every major manufacturer.</p>
+
+<h2>What to bring to a two-ram baler quote</h2>
+<ul>
+<li>Every material you bale or plan to bale, with the peak and average rate for each.</li>
+<li>Each buyer’s bale specification: weight, size, and ties.</li>
+<li>A floor plan with ceiling height, column locations, and the path from tipping floor or receiving to the baler.</li>
+<li>Available power: voltage, phase, and panel capacity at the location.</li>
+<li>How material reaches the baler now, and what conveyors or sorting equipment already exist.</li>
+<li>Forklift capacity and where finished bales will be stored and loaded.</li>
+<li>Whether new, refurbished, or used is on the table, and your timeline.</li>
+</ul>
+<p>Norton scopes a two-ram project as a complete line: the machine, the feed, power coordination, rigging, installation, wire, operator training, and service afterward. Call <a href="tel:+16628387900">(662) 838-7900</a> or <a href="/request-a-quote/?interest=baler">describe your materials and volume</a>, and we will tell you plainly whether a two-ram or an auto-tie is the better fit.</p>`,
+    faqs: [
+      { q: 'What is a two-ram baler?', a: 'A two-ram baler is a horizontal baler with two hydraulic rams set at a right angle. The main ram compresses material against a fixed wall in a closed chamber, and the second ram ejects the finished bale sideways through an automatic tier. Because the chamber clears after every bale, the machine can switch between materials.' },
+      { q: 'What is the difference between a two-ram baler and a single-ram baler?', a: 'A single-ram open-end baler compresses each charge against the bales ahead of it and extrudes them in a continuous line, which is fast on cardboard and paper. A two-ram baler makes each bale in a closed chamber and ejects it with a second ram, which gives clean material changes and better control of density on plastics, film, and cans.' },
+      { q: 'What materials can a two-ram baler handle?', a: 'Cardboard, mixed paper, PET and HDPE containers, plastic film, aluminum cans, and non-ferrous metal are common. The machine has to be specified for the hardest material you plan to bale, so confirm each material against the manufacturer’s rating.' },
+      { q: 'How much does a two-ram baler bale weigh?', a: 'Cardboard bales from a two-ram baler typically weigh about 1,200 to 2,000 pounds or more. Bale weight for plastics, film, and metals depends on the material, the pressure setting, and the bale length. Ask each buyer for a target weight and size before the machine is specified.' },
+      { q: 'How much does a two-ram baler cost?', a: 'A two-ram baler is the largest investment in the baler category and is quoted as a system with its conveyor, power, rigging, and installation, so there is no single list price. For comparison, new closed-door horizontal balers start around $30,000 and two-ram systems cost well beyond that. A refurbished machine costs roughly half the cost of new.' },
+      { q: 'Do I need a two-ram baler if I only bale cardboard?', a: 'Usually not. If nearly all of your material is cardboard or paper arriving all shift, an open-end auto-tie horizontal baler is normally faster and less expensive. A two-ram earns its price when you bale several materials or a material that a single-ram machine struggles to hold at density.' },
+      { q: 'How much space and power does a two-ram baler need?', a: 'Plan for an L-shaped machine, a feed conveyor, storage for each material, bale staging, forklift aisles, and service access, with enough ceiling height for the hopper and conveyor discharge. Power is three-phase, commonly 460 volt, sized to the power unit. Use the manufacturer’s drawings for the exact model.' },
+      { q: 'Is a used two-ram baler a good buy?', a: 'It can be, because the machine is mostly heavy steel and hydraulics that can be rebuilt. Inspect the liners, both cylinders, the power unit, the tier, the controls, and the structural welds, and find out what it baled. A used baler is sold as-is with no warranty; a refurbished one carries a shop warranty.' },
+    ],
+  },
+  // ------------------------------------------------------------------
   // 2026-11-30: baler repair service call guide (backlog item 3; the
   // baler repair / baler repair near me cluster had about 1,700
   // impressions in 28 days at an average position of 40)
@@ -318,8 +490,11 @@ export const WEEKLY_UPDATED_PAGES = new Map([
   ['balers-recycling/refurbished-balers/index.html', '2026-11-23'],
   ['services/baler-service/index.html', '2026-12-02'],
   ['brands/max-pak/index.html', '2026-11-23'],
-  ['index.html', '2026-11-30'],
-  ['blog/index.html', '2026-11-30'],
+  ['index.html', '2026-12-07'],
+  ['blog/index.html', '2026-12-07'],
+  ['balers-recycling/two-ram-balers/index.html', '2026-12-07'],
+  ['balers-recycling/horizontal-balers/index.html', '2026-12-07'],
+  ['cardboard-bale-weight/index.html', '2026-12-07'],
   ['services/index.html', '2026-11-30'],
   ['balers-recycling/used-balers/index.html', '2026-11-30'],
   ['trash-compactors/stationary/index.html', '2026-11-30'],
