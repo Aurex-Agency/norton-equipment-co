@@ -597,7 +597,9 @@ ${table('Choosing between a new, refurbished, and used baler', ['Factor', 'New',
 // entries the same way SEPTEMBER_UPDATES is, so the URL and publish date stay.
 export const NOVEMBER_UPDATES = {
   'cardboard-bale-weight': {
-    title: 'Cardboard Bale Weight by Baler Size (and What a Bale Is Worth)',
+    // Retitled 2026-12-07 to match the question searchers type: the page sat at
+    // position 8.0 on 1,258 impressions in 28 days with a 0.3% CTR.
+    title: 'How Much Does a Cardboard Bale Weigh? Bale Weight by Baler Size and What a Bale Is Worth',
     metaDesc: 'Typical cardboard bale weights for 30, 48, 60, and 72 inch vertical balers and for horizontal and two-ram machines, how much the baler itself weighs, and what a bale of OCC is worth in 2026.',
     excerpt: 'Typical bale weights by baler size, what changes them, how much the baler itself weighs, and what a bale of cardboard is worth.',
     readMins: 7,
