@@ -15,6 +15,175 @@ const PRICE_NOTE = '<p><em>About these numbers:</em> they are planning ranges dr
 
 export const WEEKLY_POSTS = [
   // ------------------------------------------------------------------
+  // 2026-12-14: compactor safety training guide (backlog item 2; compactor
+  // safety training / cardboard compactor safety / how to use a cardboard
+  // compactor had 126 impressions in 28 days at positions 12 to 46, and
+  // the only coverage was one section of the baler safety guide)
+  // ------------------------------------------------------------------
+  {
+    slug: 'compactor-safety-training-guide',
+    title: 'Compactor Safety Training: Chute Doors, Key Switches, Lockout, and Who May Operate a Commercial Compactor',
+    seoTitle: 'Compactor Safety Training: Rules, Key Switches & Lockout | Norton',
+    metaDesc: 'What compactor safety training must cover: the OSHA and child labor rules, who may load or operate, chute doors, key switches, container pulls, and lockout.',
+    date: '2026-12-14',
+    readMins: 10,
+    img: 'n-chute',
+    imgAlt: 'A commercial compactor with a fabricated steel loading chute, set between block walls',
+    topic: 'Compactor safety',
+    excerpt: 'The rules that apply to a commercial compactor, who may load, operate, and service one, a safe operating routine, the hazards by compactor type, container pulls, jam clearing under lockout, and the records to keep.',
+    answer: 'Only trained, authorized employees who are 18 or older may operate a commercial trash compactor. Workers who are 16 or 17 may load one only when it meets ANSI Z245.2, has a key-controlled switch held by an adult, cannot cycle while being loaded, and carries the Department of Labor notice. Training covers the controls and emergency stop, approved materials, chute and access doors, container pulls, and the rule that nobody enters the charge box: jams are cleared under lockout by an authorized person.',
+    cta: {
+      title: 'Have the safety systems on your compactor checked.',
+      text: 'Door interlocks, key switches, emergency stops, and gates wear like everything else. Tell us the make, model, and location and Norton can inspect the safety systems as part of a preventive maintenance visit.',
+      intent: 'maintenance',
+      label: 'Request a compactor safety inspection',
+    },
+    about: [
+      { '@type': 'Legislation', name: '29 CFR 570.63, Hazardous Occupations Order No. 12 (paper-products machines)', url: 'https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.63' },
+      { '@type': 'Legislation', name: '29 CFR 1910.147, The control of hazardous energy (lockout/tagout)', url: 'https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.147' },
+      { '@type': 'Legislation', name: '29 CFR 1910.212, General requirements for all machines', url: 'https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.212' },
+    ],
+    related: [
+      { href: '/services/preventive-maintenance/', label: 'Preventive maintenance programs' },
+      { href: '/services/compactor-repair/', label: 'Compactor repair' },
+      { href: '/services/equipment-evaluations/', label: 'Safety and compliance evaluations' },
+      { href: '/trash-compactors/steel-options/', label: 'Gates, enclosures, and chutes' },
+      { href: '/blog/trash-compactor-maintenance-checklist/', label: 'Compactor maintenance checklist' },
+      { href: '/blog/cardboard-baler-safety-training-guide/', label: 'Baler safety and operator training' },
+    ],
+    sourcesTitle: 'Rules and references cited',
+    sourcesIntro: 'The machine manual and your facility’s written procedures govern the specific compactor. These are the public sources this guide draws on:',
+    sources: [
+      { url: 'https://www.dol.gov/agencies/whd/fact-sheets/57-flsa-balers', label: 'U.S. Department of Labor, Fact Sheet #57: Hazardous Occupations Order No. 12, balers and compactors' },
+      { url: 'https://www.ecfr.gov/current/title-29/subtitle-B/chapter-V/subchapter-A/part-570/subpart-E/section-570.63', label: 'eCFR, 29 CFR 570.63: occupations involving the operation of paper-products machines' },
+      { url: 'https://www.osha.gov/control-hazardous-energy', label: 'OSHA, Control of hazardous energy (lockout/tagout)' },
+      { url: 'https://www.osha.gov/machine-guarding', label: 'OSHA, Machine guarding' },
+      { url: 'https://www.cdc.gov/niosh/face/', label: 'NIOSH Fatality Assessment and Control Evaluation (FACE) program reports' },
+    ],
+    body: `<h2>Who this guide is for</h2>
+<p>You manage a store, a warehouse, a hospital loading dock, a hotel, or an apartment building with a commercial trash compactor, and you need to know who is allowed to use it, what they have to be taught, and what the rules actually say. This guide answers those questions for the machines most businesses run: <a href="/trash-compactors/stationary/">stationary compactors</a> that push waste into a detachable receiver container, <a href="/trash-compactors/self-contained/">self-contained compactors</a> for wet waste, and the vertical and chute-fed units in apartment trash rooms.</p>
+<p>Norton has installed, serviced, and trained operators on commercial compactors across the Mid-South since 1997. The rules overlap heavily with balers, and our <a href="/blog/cardboard-baler-safety-training-guide/">baler safety and operator training guide</a> covers them in depth for that machine. This guide covers what is different about a compactor. It is not a substitute for the manufacturer’s manual, your facility’s written procedures, or legal advice. Where this guide and your manual disagree, follow the manual and ask the manufacturer.</p>
+
+<h2>Why compactors hurt people</h2>
+<p>The danger is inside the charge box, where the ram travels, out of sight from the loading position. NIOSH fatality reports describe the same patterns: a worker climbs into a hopper to free bridged material, reaches past a door while the ram moves, tapes or jumpers an interlock, or starts a machine while a coworker is inside or behind it. Nearly every case involves a defeated safeguard or an operator not trained on that machine.</p>
+
+<h2>The rules that apply to a commercial compactor</h2>
+<p>There is no OSHA standard titled “compactors.” The rules come from several places:</p>
+${table('Rules that govern commercial compactor operation', ['Rule', 'What it covers on a compactor', 'Who it binds'], [
+  ['<strong>OSHA 29 CFR 1910.212</strong> (machine guarding)', 'The point of operation, where the ram meets the charge box opening, must be guarded so no part of a person is in the danger zone during the cycle. On a compactor this means the chute or hopper, the loading door and its interlock, gates, and access panels.', 'Every employer'],
+  ['<strong>OSHA 29 CFR 1910.147</strong> (lockout/tagout)', 'Clearing jams, cleaning the charge box, and maintenance require the compactor to be shut down, isolated from its energy source, and locked out by an authorized employee under a written procedure.', 'Every employer with powered equipment'],
+  ['<strong>OSHA General Duty Clause</strong>, Section 5(a)(1)', 'Where no specific standard applies, the employer must still provide a workplace free of recognized hazards, including traffic around container pulls.', 'Every employer'],
+  ['<strong>ANSI Z245.2</strong> (stationary compactors)', 'The voluntary consensus standard for the safety of stationary compactors: guarding, interlocks, controls, labels, and the owner’s duty to train operators. ANSI Z245.5 is the companion standard for balers.', 'Manufacturers, installers, and owners who adopt it; required for the minor-loading exception below'],
+  ['<strong>FLSA Hazardous Occupations Order 12</strong>, 29 CFR 570.63', 'The federal child labor rule for paper-products machines. It covers “paper box compactors,” defined broadly as powered machines that stay in place while compacting refuse, including boxes, into a container or a truck. That takes in most commercial trash compactors.', 'Every employer with workers under 18'],
+  ['<strong>OSHA 29 CFR 1910.132</strong> (PPE)', 'Gloves, eye protection, and footwear chosen from the employer’s written hazard assessment for the trash room or dock.', 'Every employer'],
+])}
+<p>Tennessee runs a state OSHA plan (TOSHA) that enforces standards at least as strict as the federal ones. Mississippi and Arkansas are federal OSHA states. Treat the rules above as the minimum.</p>
+
+<h2>Who may load, operate, and service a compactor</h2>
+<p>Three questions decide what a person may do at the machine: how old they are, whether they have been trained and authorized on that compactor, and whether they are authorized for lockout.</p>
+${table('What each person may do at a commercial compactor', ['Person', 'Load material', 'Start, run, and stop the compactor', 'Clear jams, open access panels, or service'], [
+  ['Under 16', 'No', 'No', 'No'],
+  ['Age 16 or 17', 'Only on a compactor that meets the minor-loading conditions below', 'No', 'No'],
+  ['18 or older, not trained on this machine', 'Only as the facility’s procedure allows, never at the controls', 'No', 'No'],
+  ['18 or older, trained and authorized operator', 'Yes', 'Yes', 'No, unless also an authorized lockout employee'],
+  ['Authorized lockout employee or service technician', 'Yes', 'Yes', 'Yes, under the written lockout procedure'],
+  ['Hauler’s driver', 'No', 'Follows the facility’s and the hauler’s procedures for the pull', 'No'],
+])}
+<h3>Workers under 18</h3>
+<p>Hazardous Occupations Order 12 prohibits anyone under 18 from operating or unloading a paper box compactor, or helping to. The 1996 exception lets a 16 or 17 year old <strong>load</strong> one, and only load it, when every condition in 29 CFR 570.63 is met:</p>
+<ol>
+<li>The compactor meets ANSI Z245.2-1992, or a later edition the Department of Labor has found to be at least as protective. The manufacturer’s compliance plate or documentation is your proof.</li>
+<li>It has an on-off switch with a key lock or an equivalent system, and the key or control stays with an employee who is 18 or older.</li>
+<li>It cannot be operated while it is being loaded. A working door or gate interlock is what does this.</li>
+<li>The employer posts the required notice on the compactor stating that it meets the ANSI standard, that 16 and 17 year olds may load it but may not operate or unload it, and that no one under 16 may load, operate, or unload it.</li>
+</ol>
+<p>If the compactor is older than the 1992 standard, has no compliance documentation, or has a damaged or bypassed interlock, the exception does not apply and no one under 18 may load it. The Department of Labor’s <a href="https://www.dol.gov/agencies/whd/fact-sheets/57-flsa-balers">Fact Sheet 57</a> explains the notice and the approved standard editions.</p>
+<h3>Adults: authorized means trained on this machine</h3>
+<p>Being 18 is the floor, not the qualification. Each operator is trained on the specific compactor before running it, the employer keeps a written list of who is authorized, and the key stays out of reach of anyone not on the list. Experience on another brand does not count until someone trains them on yours.</p>
+
+<h2>How to use a cardboard compactor safely: the operating routine</h2>
+<p>Match these steps against your manual; every model differs.</p>
+<ol>
+<li><strong>Walk around first.</strong> Check that guards, gates, the chute or loading door, and access panels are closed and undamaged; the emergency stop is reachable and not blocked; there is no hydraulic fluid on the pad; and the container is seated and locked to the compactor.</li>
+<li><strong>Check the container status.</strong> Read the full light or pressure gauge. A full container means stop loading and call for a pull, not run extra cycles.</li>
+<li><strong>Load only approved material.</strong> Break down boxes. Keep out the items on the <a href="/what-you-should-never-put-into-a-commercial-compactor/">never-put-in-a-compactor list</a>: aerosol cans, propane cylinders, batteries, liquids in a dry compactor, hazardous waste, and anything the hauler or landfill excludes.</li>
+<li><strong>Load from outside the danger zone.</strong> Material goes in through the chute, hopper, or door. Hands, arms, and feet stay outside the opening, and nobody leans, climbs, or steps into it.</li>
+<li><strong>Close the door or gate, then cycle.</strong> Start the cycle only from the designated control with the door closed and everyone clear. Never start a machine you cannot see around.</li>
+<li><strong>If material bridges, do not reach in.</strong> Cycle again with the door closed if the manual allows it. If it is still stuck, stop the machine, remove the key, and report it.</li>
+<li><strong>Finish by securing the machine.</strong> Remove the key and return it to the person responsible for it. Keep the area around the chute and the pad clear.</li>
+</ol>
+
+<h2>Hazards and training points by compactor type</h2>
+${table('Compactor safety training points by machine type', ['Compactor type', 'Specific hazard', 'What operators must be taught'], [
+  ['<a href="/trash-compactors/stationary/">Stationary</a>, ground or dock fed', 'The open charge box behind the loading door or hopper; falls from a dock-level opening', 'The door or gate interlock; never stepping onto or into the hopper; where fall protection or guarding sits at a dock opening'],
+  ['Through-wall chute or doghouse', 'The operator inside cannot see the ram or the area outside the wall', 'Who is allowed to start the cycle, from which control, and how to confirm the outside area is clear'],
+  ['<a href="/trash-compactors/self-contained/">Self-contained</a>', 'Wet waste, liquid in the container, and slick pads; the whole unit leaves on the truck', 'Approved wet materials, spill and drain rules, and staying clear when the hauler disconnects power and loads the unit'],
+  ['<a href="/trash-compactors/vertical-apartment/">Vertical and chute-fed apartment units</a>', 'Automatic start from a photo eye or timer when material drops down the chute', 'That the machine can start without anyone pressing a button, and that the chute discharge and the compactor are locked out before anyone works there'],
+  ['<a href="/trash-compactors/pre-crusher/">Pre-crusher</a> and <a href="/trash-compactors/auger/">auger</a>', 'Very high force on bulky items, and on an auger a continuously turning screw', 'Approved materials, staying clear of the infeed, and that only authorized technicians open access covers'],
+  ['Cart tippers', 'Pinch points between the cart, the cradle, and the hopper during the lift', 'Two-hand or hold-to-run controls where fitted, standing clear of the lift path, and never riding or steadying a lifting cart'],
+])}
+<p>Norton fabricates <a href="/trash-compactors/steel-options/">steel enclosures, gates, and chutes</a> that preserve the machine’s guarding and interlocks, and the <a href="/blog/commercial-compactor-installation-guide/">installation guide</a> explains how loading and guarding are planned before a machine goes in.</p>
+
+<h2>Chute doors, interlocks, and key switches</h2>
+<h3>Door and gate interlocks</h3>
+<p>The interlock is the switch that stops the ram, or prevents a cycle, when a loading door, gate, or access panel is open. It is what makes the machine legal for a 16 or 17 year old to load, and it is what protects an adult who reaches toward the opening by habit. When it fails, the machine stops running, and the temptation is to tape the switch or jumper the circuit to finish the shift. Do not. A failed interlock is a stop-and-call-service condition, and the compactor stays out of service until it is repaired. The <a href="/trash-compactor-repair-signs/">compactor repair signs guide</a> lists the other out-of-service conditions.</p>
+<h3>Key switches and every place a cycle can start</h3>
+<p>Most commercial compactors start from a key switch at the loading point, and many also have a remote start, a second station inside the building, or an automatic start from a photo eye or a timer. Operators need to know every place the machine can be started, and where the emergency stop is without looking for it. The key controls who can operate; it is not lockout, because turning a key does not isolate the energy source.</p>
+
+<h2>Container pulls and the hauler</h2>
+<p>The container swap is a separate hazard that training often skips. The hauler’s roll-off truck winches the container onto its frame and pulls away, sometimes in a lot shared with customers and forklifts.</p>
+<ul>
+<li>Stop loading and keep everyone away from the container, the cable path, and the truck while it is being pulled or returned.</li>
+<li>Never cycle a stationary compactor with the container detached. The ram can push material onto the pad or extend into open space.</li>
+<li>Confirm the returned container is seated and locked before the first cycle; a gap at the seal spills waste and wears the machine.</li>
+<li>Self-contained units are disconnected from power before they are loaded onto the truck. Agree with the hauler on who does that and how.</li>
+</ul>
+
+<h2>Jams, cleaning, and lockout/tagout</h2>
+<p>Clearing a jam, removing material from behind the ram, or cleaning the charge box is servicing under 29 CFR 1910.147. The narrow exception for minor servicing during normal production does not cover reaching into a compactor that is still energized. A compliant procedure for your machine comes from the manual and your written energy-control program, and generally follows this order:</p>
+<ol>
+<li>Stop the machine with the normal control and remove the key.</li>
+<li>Notify affected employees, including anyone at a remote start station.</li>
+<li>Turn off the disconnect that feeds the compactor and the power unit.</li>
+<li>The authorized employee applies a personal lock and tag to the disconnect.</li>
+<li>Release or block stored energy as the manual directs. Hydraulic pressure and a ram held in an extended position are stored energy.</li>
+<li>Verify isolation by trying to start the machine from every control. Nothing should move.</li>
+<li>Clear the jam or clean the charge box, then remove tools, close covers, and confirm everyone is clear.</li>
+<li>The person who applied the lock removes it, restores power, and tests the door interlock and emergency stop before the machine returns to service.</li>
+</ol>
+<p>Everyone else who works near the compactor is an affected employee and is trained to recognize a lockout and never to start a locked-out machine. If the jam keeps coming back, or the ram stalls, drifts, or sounds wrong, it is a repair, not a training issue. The <a href="/blog/compactor-repair-request-checklist/">compactor repair request checklist</a> lists what to have ready when you call Norton’s <a href="/services/compactor-repair/">compactor repair</a> team.</p>
+
+<h2>What a compactor training program covers</h2>
+<p>Use this as a syllabus and match each item to the manual for your model.</p>
+<ul>
+<li>The machine: its type, its controls, every start location, the emergency stop, and the full-container indication.</li>
+<li>Approved and prohibited materials, including the hauler’s and the landfill’s restrictions.</li>
+<li>The pre-use walk-around and what to do when something fails it.</li>
+<li>Loading from outside the danger zone, and the absolute rule that nobody enters the charge box, hopper, or chute.</li>
+<li>Interlocks, gates, and guards: what they do and why they are never bypassed.</li>
+<li>Jams: stop, remove the key, report. Only authorized employees clear jams, under lockout.</li>
+<li>Container pulls, truck traffic, and the self-contained disconnect.</li>
+<li>Stop-and-call conditions: a failed interlock or emergency stop, a hydraulic leak, a ram that stalls or drifts, new noises, a container that will not seat, or repeated faults.</li>
+<li>PPE from the facility’s hazard assessment, and housekeeping on the pad and in the trash room.</li>
+<li>For supervisors: the minor-loading rules, the posted notice, and who holds the key.</li>
+</ul>
+<h3>How often to train, and what to keep on file</h3>
+<p>Train before anyone runs the machine. Retrain after an incident or near miss, when the compactor, the procedure, or the job changes, and when an inspection shows someone is not following the procedure. Many facilities add an annual refresher, and the lockout standard requires each energy-control procedure to be inspected at least annually. Keep the list of authorized operators with training dates, the training content, the written lockout procedure and its annual inspection, the manual and ANSI documentation, the posted Department of Labor notice if minors load the machine, and maintenance records that show interlocks and emergency stops were tested. The <a href="/blog/trash-compactor-maintenance-checklist/">compactor maintenance checklist</a> gives operators a way to record what they see between service visits.</p>
+
+<h2>Where Norton fits</h2>
+<p>Norton installs compactors with operator training included, retrains crews on machines we did not sell, and tests interlocks, key switches, and emergency stops on every <a href="/services/preventive-maintenance/">preventive maintenance</a> visit. If you are not sure whether an older compactor meets the ANSI standard, an <a href="/services/equipment-evaluations/">equipment evaluation</a> documents the condition of its guarding and controls. Property managers running chute-fed systems will find more in the <a href="/blog/apartment-high-rise-compactors-property-managers-guide/">apartment compactor guide</a>. If a safety device on your compactor is damaged or bypassed, take the machine out of service and call <a href="tel:+16628387900">(662) 838-7900</a>, or <a href="/request-a-quote/?interest=maintenance">request a safety inspection</a>.</p>`,
+    faqs: [
+      { q: 'Is compactor safety training required by OSHA?', a: 'OSHA has no standard written only for compactors, but its machine guarding rule (29 CFR 1910.212), its lockout/tagout rule (29 CFR 1910.147), and the General Duty Clause apply, and the lockout rule requires training for authorized and affected employees. ANSI Z245.2 also puts operator training on the owner. In practice every operator should be trained on the specific machine and the training recorded.' },
+      { q: 'Can a 16 or 17 year old use a trash compactor at work?', a: 'A 16 or 17 year old may load a compactor, and only load it, if the machine meets ANSI Z245.2, has a key-controlled switch held by an adult, cannot run while it is being loaded, and carries the posted Department of Labor notice. No one under 18 may operate or unload it, and no one under 16 may load, operate, or unload it.' },
+      { q: 'How do you use a cardboard compactor safely?', a: 'Walk around the machine first, confirm the container is seated and not full, break down boxes, and load only approved material from outside the opening. Close the door or gate before starting the cycle from the designated control, keep everyone clear, and never reach or climb into the chute or charge box. If material jams, stop the machine, remove the key, and report it.' },
+      { q: 'Is the key switch on a compactor the same as lockout?', a: 'No. The key switch is an operating control that limits who can start the machine. Lockout under OSHA 29 CFR 1910.147 means turning off the disconnect that feeds the compactor, applying a personal lock and tag, releasing or blocking stored hydraulic energy, and verifying the machine cannot start before anyone works inside it.' },
+      { q: 'What should an operator do if a compactor jams?', a: 'Stop the machine, remove the key, keep everyone away, and report it to the supervisor. The operator does not reach in, climb into the hopper, or open access panels. An authorized employee clears the jam under the written lockout procedure, and a jam that keeps returning is reported for repair.' },
+      { q: 'What does ANSI Z245.2 cover?', a: 'ANSI Z245.2 is the American National Standard for the safety of stationary compactors. It covers design, construction, guarding, interlocks, controls, labeling, installation, and the owner’s responsibilities for operation and training. It is voluntary on its own, but the federal rule that lets 16 and 17 year olds load a compactor requires the machine to meet it.' },
+      { q: 'Can a compactor run while the container is being pulled?', a: 'No. Stop loading while the hauler pulls or returns the container, keep everyone away from the truck and cable, and never cycle a stationary compactor with the container detached. Confirm the returned container is seated and locked before the first cycle. Self-contained units are disconnected from power before the truck loads them.' },
+      { q: 'How often should compactor operators be retrained?', a: 'Before first use, after any incident or near miss, whenever the machine, the procedure, or the job assignment changes, and when an inspection shows someone is not following the procedure. Many facilities add an annual refresher, and the lockout standard requires an annual inspection of each energy-control procedure.' },
+    ],
+  },
+  // ------------------------------------------------------------------
   // 2026-12-07: two-ram baler buyer's guide (backlog item 11; two ram
   // baler / 2 ram baler / two ram balers / 2 ram balers had about 90
   // impressions in 7 days at positions 33 to 54, and the horizontal
@@ -490,12 +659,16 @@ export const WEEKLY_UPDATED_PAGES = new Map([
   ['balers-recycling/refurbished-balers/index.html', '2026-11-23'],
   ['services/baler-service/index.html', '2026-12-02'],
   ['brands/max-pak/index.html', '2026-11-23'],
-  ['index.html', '2026-12-07'],
-  ['blog/index.html', '2026-12-07'],
+  ['index.html', '2026-12-14'],
+  ['blog/index.html', '2026-12-14'],
   ['balers-recycling/two-ram-balers/index.html', '2026-12-07'],
   ['balers-recycling/horizontal-balers/index.html', '2026-12-07'],
   ['cardboard-bale-weight/index.html', '2026-12-07'],
   ['services/index.html', '2026-11-30'],
+  ['services/compactor-repair/index.html', '2026-12-14'],
+  ['trash-compactors/self-contained/index.html', '2026-12-14'],
+  ['blog/commercial-compactor-installation-guide/index.html', '2026-12-14'],
+  ['blog/commercial-baler-troubleshooting/index.html', '2026-12-14'],
   ['balers-recycling/used-balers/index.html', '2026-11-30'],
   ['trash-compactors/stationary/index.html', '2026-11-30'],
 ]);
