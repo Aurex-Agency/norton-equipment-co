@@ -21,19 +21,19 @@ export const WEEKLY_POSTS = [
   // ------------------------------------------------------------------
   {
     slug: 'baling-wire-gauge-chart',
-    title: 'Baling Wire Gauge and Length Chart: Which Bale Ties Fit Your Baler',
-    seoTitle: 'Baling Wire Gauge Chart: Tie Length & Gauge by Baler Size | Norton',
-    metaDesc: 'Baling wire gauge chart with diameters, break strengths, and tie lengths for 30 to 72 inch vertical balers and horizontals, plus how to measure a bale for wire.',
+    title: 'Baling Wire Gauge and Length Chart: How to Choose the Right Bale Ties',
+    seoTitle: 'Baling Wire Gauge & Bale Tie Length Chart | Norton',
+    metaDesc: 'Compare baling wire gauges and model-specific tie length examples. Learn what to check in your baler manual and what to send Norton for a wire quote.',
     date: '2026-12-21',
-    readMins: 9,
+    readMins: 5,
     img: 'baling-wire',
     imgAlt: 'A twisted steel wire tie holding a compressed cardboard bale',
     topic: 'Baling wire',
-    excerpt: 'Gauge, diameter, and break strength side by side, the tie length that fits each baler size, a formula for measuring your own bale, and how to order wire that does not snap.',
-    answer: 'Most 60 inch vertical cardboard balers use 14 foot single-loop ties in 13 or 14 gauge. Small 30 and 42 inch machines take shorter ties, often around 9.5 to 10 feet in 14 gauge, and 72 inch machines usually need 16 to 17 feet. Horizontal balers use longer, heavier ties or boxed wire in 10 to 12 gauge. To check a length, double the bale height plus the bale depth, then add 12 to 18 inches for the knot. The baler manual has the final word.',
+    excerpt: 'Compare published wire specifications, see why tie length varies by machine, and get the details ready for your next order.',
+    answer: 'Choose baling wire from the specification for your exact baler model and material. For cut ties, confirm the type, gauge, finish and length. For a machine with an automatic tier, confirm the continuous wire specification and package format. The examples on this page are specific to their sources, not universal sizes or a list of current Norton stock.',
     cta: {
-      title: 'Get wire that fits your baler.',
-      text: 'Tell Norton the baler make and model, what you bale, and about how many bales you make a week. We will match the gauge and length and set up delivery or pickup.',
+      title: 'Need a baling wire quote?',
+      text: 'Send Norton your baler make and model, the wire spec you have, and what you bale. Ask us to confirm fit, availability, and delivery options before ordering.',
       intent: 'wire',
       label: 'Request a baling wire quote',
     },
@@ -45,132 +45,57 @@ export const WEEKLY_POSTS = [
       { href: '/differences-single-loop-double-loop-bale-wire/', label: 'Single-loop vs. double-loop wire' },
       { href: '/cardboard-bale-weight/', label: 'Cardboard bale weights' },
     ],
-    sourcesTitle: 'Where these numbers come from',
-    sourcesIntro: 'Your baler’s manual governs the wire it takes. The diameters, break strengths, and example tie sizes in this guide come from published supplier and manufacturer references:',
+    sourcesTitle: 'Where these examples come from',
+    sourcesIntro: 'Use the current manual or manufacturer guidance for your exact machine. These references are examples, not a substitute for its specification:',
     sources: [
-      { url: 'https://www.uline.com/BL_8971/Baling-Wire', label: 'Uline, baling wire specifications: gauge, length, break strength, and ties per coil' },
-      { url: 'https://harmony1.com/?p=4948', label: 'Harmony Enterprises, baling wire reference guide by baler model' },
-      { url: 'https://adam-mcanally-sfea.squarespace.com/new-page-1', label: 'Baling Supply LLC, wire gauge, diameter, and tie length reference' },
-      { url: 'https://maxpakbalers.com/vertical-balers/', label: 'MAX-PAK, vertical baler bale sizes (Norton is a factory-authorized MAX-PAK dealer)' },
-      { url: 'https://www.osha.gov/control-hazardous-energy', label: 'OSHA, control of hazardous energy (lockout/tagout, 29 CFR 1910.147)' },
+      { url: 'https://www.uline.com/BL_8971/Baling-Wire', label: 'Uline baling wire catalog: product format, gauge, and published break strength' },
+      { url: 'https://harmony1.com/baling-wire/', label: 'Harmony Enterprises baling wire reference guide by model' },
     ],
-    body: `<h2>Who this guide is for</h2>
-<p>You are out of baling wire, or close to it, and the order form wants a gauge and a length. Or the ties you have keep snapping, and you suspect they are the wrong ones. This guide gives you the chart, a way to check it against your own bale, and the details to have ready when you order.</p>
-<p>Norton stocks and delivers <a href="/balers-recycling/baling-wire/">baling wire and bale ties</a> across Memphis, North Mississippi, and the Mid-South, and has serviced the balers that use them since 1997. The charts below are starting points. The manual for your baler decides which wire it takes, and a tie that worked in the last machine may not fit this one.</p>
+    body: `<h2>What size baling wire should I order?</h2>
+<p>Start with the make and model on the baler, not the width in its name. Look up the wire specification for that exact machine and the material you bale. If the label on your last bundle differs from the manual, or you do not have the manual, ask the manufacturer or <a href="/request-a-quote/?interest=wire">send Norton the model and the label</a> before reordering. Do not size a tie by measuring a bale alone.</p>
+<p>On a cut tie, confirm the tie type, gauge, finish and length. On an auto-tie machine, check the specification for the tier and how the continuous wire is packaged. A cut-to-length tie and a box or stem of continuous wire are not interchangeable.</p>
 
-<h2>Baling wire gauge chart: diameter and break strength</h2>
-<p>Wire gauge runs backward. The lower the number, the thicker and stronger the wire, so 11 gauge is heavier than 14. The differences look small on paper and are easy to feel in the hand.</p>
-${table('Baling wire gauge, diameter, and typical break strength', ['Gauge', 'Diameter', 'Typical break strength, painted or black tie', 'Typical break strength, galvanized tie', 'Where it is commonly used'], [
-  ['14 gauge', 'About 0.080 inch', 'About 375 pounds', 'About 450 pounds', 'Vertical balers on cardboard; small balers and lighter bales'],
-  ['13 gauge', 'About 0.092 inch', 'About 500 pounds', 'About 575 pounds', 'Vertical balers on cardboard, including heavier 60 and 72 inch bales'],
-  ['12 gauge', 'About 0.106 inch', 'About 650 pounds', 'About 725 pounds', 'Plastics and paper in vertical balers; horizontal and auto-tie balers'],
-  ['11 gauge', 'About 0.121 inch', 'About 850 pounds', 'About 925 pounds', 'Foam and other springy material; horizontal and two-ram balers'],
-  ['10 gauge', 'About 0.135 inch', 'About 970 pounds (boxed wire)', 'Ask the supplier', 'Auto-tie and two-ram balers making heavy bales'],
+<h2>Baling wire gauge chart: published supplier examples</h2>
+<p>A lower gauge number generally means thicker wire within the same wire gauge system. That does not tell you the strength or fit on its own. Here are Uline catalog examples. The numbers are published break strengths for the products listed, not lifting ratings or Norton specifications.</p>
+${table('Uline single-loop hand-tie wire examples', ['Gauge', 'Painted tie break strength', 'Galvanized tie break strength'], [
+  ['14 gauge', '375 pounds', '450 pounds'],
+  ['13 gauge', '500 pounds', '575 pounds'],
+  ['12 gauge', '650 pounds', '725 pounds'],
+  ['11 gauge', '850 pounds', '925 pounds'],
 ])}
-<p>Break strengths are published figures from one national supplier and vary by manufacturer and finish. They describe a straight pull on one wire. A knot, a kink, or a sharp edge on the bale lowers what the tie holds in practice, so treat the number as a way to compare gauges, not as a load rating for lifting. Never lift a bale by its ties.</p>
+<p>Uline lists automatic wire separately. For instance, its 12-gauge boxed wire is listed at 630 pounds, not the 650 or 725 pounds shown for its 12-gauge hand ties. Check the specification for the exact product and never use a bale tie as a lifting point.</p>
 
-<h2>Bale tie length and gauge by baler size</h2>
-<p>The size in a vertical baler’s name is the width of its chamber. The tie does not run across that width. On most vertical balers it wraps the bale the other way, around the height and the depth, which is why a 60 inch and a 72 inch machine with the same depth and bale height can use the same tie.</p>
-${table('Typical bale tie length and gauge by baler type', ['Baler', 'Typical tie length', 'Typical gauge on cardboard', 'Notes'], [
-  ['30 to 42 inch vertical', 'About 9.5 to 10 feet', '14 gauge', 'Bale heights differ widely in this class, so measure before you order'],
-  ['60 inch vertical', '14 feet; 16 feet on deeper chambers', '13 or 14 gauge', 'The most common size in retail and warehouse back rooms'],
-  ['72 inch vertical', '16 to 17 feet; 14 feet on some shallower chambers', '13 gauge; ask about 12 for heavier bales', 'Chamber depth decides the length'],
-  ['Closed-door horizontal, manual tie', '16 to 21 feet', '11 to 13 gauge', 'Ties usually run around the bale length and width'],
-  ['Open-end auto-tie horizontal', 'Continuous boxed or stem wire', '10 to 12 gauge', 'The tier is built for one gauge and finish; use what the manual calls for'],
-  ['Two-ram', 'Continuous boxed or stem wire', '10 to 12 gauge', 'Number of wires and gauge are set by material'],
+<h2>Bale tie lengths: examples by exact baler model</h2>
+<p>Harmony publishes these wire pairings for its machines. The examples explain why width alone is not a reliable way to buy wire. Do not apply them to another make or model, or assume any example is in stock at Norton.</p>
+${table('Selected Harmony manufacturer examples', ['Harmony baler model', 'Published tie length', 'Published gauge'], [
+  ['M30STD and M42HD', '9.5 feet', '14 gauge'],
+  ['M60CB', '14 feet', '13 gauge'],
+  ['M72HD', '17 feet', '13 gauge'],
 ])}
-<p>As a real example, Harmony, a baler manufacturer, publishes 14 foot, 13 gauge ties for its 60 inch vertical cardboard balers, 9.5 foot, 14 gauge ties for its 30 and 42 inch models, and 17 foot, 13 gauge ties for its 72 inch high-density machine. Another brand with the same chamber width may call for something else.</p>
-<p>If you are not sure which class your machine falls in, the <a href="/blog/vertical-baler-buyers-guide/">vertical baler buyer’s guide</a> compares the 30, 42, 60, and 72 inch sizes, and the <a href="/blog/horizontal-baler-guide/">horizontal baler guide</a> explains how closed-door and auto-tie machines differ.</p>
+<p>Material can matter even on the same machine: Harmony lists different wire for cardboard and PET on its S60XDRC. Use the manufacturer’s recommendation for both your model and material. If a recycler specifies “mill size,” ask it about the finished bale it accepts, but use the machine manufacturer’s guidance for the wire. The <a href="/cardboard-bale-weight/">bale weight guide</a> and <a href="/blog/recycler-requirements-before-buying-baler/">recycler requirements guide</a> explain what to ask the recycler.</p>
 
-<h2>How to measure a bale for tie length</h2>
-<p>If the manual is gone, a finished bale will tell you what you need. Measure one that is out of the machine and sitting on a stable surface.</p>
-<ol>
-<li><strong>See which way the ties run.</strong> On most vertical balers they go over the top, down the front, under, and up the back. On many horizontals they run around the length and width.</li>
-<li><strong>Measure the two dimensions the tie wraps.</strong> For a vertical baler that is bale height and bale depth, front to back.</li>
-<li><strong>Add them and double the total.</strong> That is the distance around the bale.</li>
-<li><strong>Add 12 to 18 inches</strong> for the loop and the twist.</li>
-<li><strong>Round up to the next stocked length.</strong> A few extra inches can be tucked in. A tie that is short cannot be tied at all.</li>
-</ol>
-${table('Tie length worked out for common bale sizes', ['Bale size', 'Dimensions the tie wraps', 'Distance around', 'With 12 to 18 inches to tie', 'Length to order'], [
-  ['60 wide × 48 high × 30 deep (vertical)', '48 and 30 inches', '156 inches', '168 to 174 inches', '14 feet; step up if your knot needs more than 12 inches'],
-  ['60 wide × 48 high × 40 deep (vertical)', '48 and 40 inches', '176 inches', '188 to 194 inches', '16 feet'],
-  ['72 wide × 48 high × 42 deep (vertical)', '48 and 42 inches', '180 inches', '192 to 198 inches', '16 to 17 feet'],
-  ['60 long × 42 wide (horizontal)', '60 and 42 inches', '204 inches', '216 to 222 inches', '18 feet; confirm the knot allowance'],
-  ['72 long × 48 wide (horizontal)', '72 and 48 inches', '240 inches', '252 to 258 inches', '21 feet; confirm the knot allowance'],
-])}
-<p>The first and third rows match real machines. MAX-PAK lists a 30 × 48 × 60 inch bale for its MP60HD and a 42 × 48 × 72 inch bale for its MP7242. A bale also grows a little when the platen comes up and the pressure is released, which is one more reason not to order a tie that only just reaches.</p>
-
-<h2>What wire do you need for mill size bales?</h2>
-<p>People use “mill size” for the large bale a paper mill or recycler wants to handle, usually from a 60 or 72 inch vertical or a horizontal baler. There is no single wire for it. The length still comes from the bale dimensions, commonly 14 to 17 feet on a vertical, and the gauge has to suit a heavier bale: 13 gauge is a common choice on a vertical, with 12 gauge where bales are heavier or ties have been breaking.</p>
-<p>Ask the buyer about bale size, weight, and the number of ties before you standardize on a wire. The <a href="/cardboard-bale-weight/">cardboard bale weight guide</a> shows what each size of baler typically produces, and the <a href="/blog/recycler-requirements-before-buying-baler/">recycler requirements guide</a> lists the other questions worth asking.</p>
-
-<h2>Match the wire to the material, not only the machine</h2>
-<p>Cardboard is forgiving. Once compressed, it pushes back less than plastic does. Material that wants to spring open puts more load on every tie, and the answer is a heavier gauge, more ties, or both, within what the baler allows.</p>
-<ul>
-<li><strong>Cardboard:</strong> 13 or 14 gauge on verticals, 11 to 13 on manual-tie horizontals.</li>
-<li><strong>Newspaper and office paper:</strong> dense, heavy bales. 12 or 13 gauge is typical.</li>
-<li><strong>Stretch wrap and film:</strong> 13 or 14 gauge on verticals, 11 or 12 on horizontals. Film slides and expands, so watch the first few bales.</li>
-<li><strong>Plastic bottles and containers:</strong> 12 or 13 gauge on verticals, 11 or 12 on horizontals.</li>
-<li><strong>Foam:</strong> 11 gauge is typical, on a machine rated for foam.</li>
-</ul>
-<p>If you bale several materials in one machine, stock wire for the hardest one or keep two clearly labeled bundles.</p>
-
-<h2>Single-loop, double-loop, or boxed wire</h2>
-${table('Types of baling wire compared', ['Type', 'How it ties', 'Best fit'], [
-  ['Single-loop bale ties', 'A straight wire with a loop on one end; thread it, pass the tail through the loop, and twist', 'Most vertical balers and some manual-tie horizontals'],
-  ['Double-loop bale ties', 'A loop on each end; the ends connect without a hand twist', 'High-density balers, springy material, and crews that want faster tying'],
-  ['Boxed or stem wire', 'Continuous wire fed through an automatic tier', 'Auto-tie horizontal and two-ram balers'],
-])}
-<p>“Cut and loop” wire usually means the first type: wire cut to length with a loop already formed on one end. Our comparison of <a href="/differences-single-loop-double-loop-bale-wire/">single-loop and double-loop bale wire</a> covers the trade-offs in more depth. If you run a two-ram, the <a href="/blog/two-ram-baler-guide/">two-ram baler guide</a> explains why the tier is so particular about its wire.</p>
-<h3>Black annealed, painted, or galvanized</h3>
-<p>Annealed wire is heat-treated to make it soft enough to bend and twist, and it is the usual choice for boxed wire. Painted ties have a coating that keeps hands and bales cleaner. Galvanized wire has a zinc coating that resists rust and suits bales stored outdoors or in damp areas. Whichever you choose, keep it dry. Rusted wire is weaker and harder to thread.</p>
-
-<h2>How much wire to order</h2>
-<p>Most vertical balers use four or five ties a bale. Multiply ties per bale by bales per week, then divide the bundle count by that number to see how long a bundle lasts. Counts vary by supplier and gauge: 14 and 13 gauge ties are often packed 125 or 250 to a bundle, 12 gauge about 125, and 11 gauge about 62.</p>
-<p><strong>A hypothetical example:</strong> a store making eight bales a week with five ties each uses 40 ties a week. A 250 count bundle lasts about six weeks, and a 125 count bundle about three. This example is illustrative, not a Norton customer result. Reorder when you open the last bundle, not when you finish it, because a baler with no wire is a baler that is down.</p>
-<p>Wire usually works out to a few dollars a bale, which the <a href="/blog/how-much-does-a-baler-cost/">baler cost guide</a> puts next to the other running costs. Going to a lighter gauge to save on that number rarely pays, because one broken bale costs more in labor than the difference.</p>
-
-<h2>Why baling wire breaks</h2>
-${table('Common baling wire problems and what to check', ['What you see', 'Likely causes', 'What to do'], [
-  ['Ties snap when the platen comes up', 'Gauge too light, too few ties, an overfilled chamber, or rusted wire', 'Check the gauge and tie count against the manual; stop at the full-bale mark'],
-  ['Ties break at the knot', 'Overtwisted or kinked wire, or a twist started too close to the loop', 'Retrain on the tying method in the manual'],
-  ['Ends will not meet', 'Tie too short, or the bale made too tall', 'Measure a finished bale; order the next length up'],
-  ['Bale is loose or barrels in the middle', 'Slack ties, uneven loading, or low pressure', 'Load evenly and tie snugly; if it continues, have the hydraulics checked'],
-  ['Wire will not thread through the slots', 'Bent wire, packed debris, or a damaged platen or floor', 'Use straight wire. Debris and damage are handled by an authorized person under lockout'],
-  ['Auto-tier misfeeds or misses', 'Wrong gauge or finish, inconsistent wire, or tier wear', 'Match the wire to the tier; call for service if it repeats'],
-])}
-<p>If the wire is right and the problem stays, the machine is telling you something. The <a href="/blog/commercial-baler-troubleshooting/">baler troubleshooting guide</a> covers tying and loose-bale faults, and Norton’s <a href="/services/baler-service/">baler service</a> team works on every major brand.</p>
-
-<h2>Handling and tying wire safely</h2>
-<p>Baling wire is springy, sharp at the cut end, and under load once the bale is tied. Follow the baler manual and your facility’s written procedures, including the protective equipment they call for. In most operations that means eye protection and cut-resistant gloves.</p>
-<ul>
-<li>Only trained, authorized operators who are 18 or older tie and eject bales. Workers under 18 may not operate or unload a baler under 29 CFR 570.63.</li>
-<li>Thread ties through the slots from outside, in the machine state the manual specifies for tying. Nobody reaches or leans into the chamber or bypasses an interlock.</li>
-<li>If wire or cardboard is jammed in the slots, stop. Clearing it is a job for an authorized person after lockout under OSHA 29 CFR 1910.147.</li>
-<li>Keep others back when a coil is opened or a finished bale is ejected, and stand to the side when a tie has to be cut. A released wire can whip.</li>
-<li>Pick up cut ends. Loose wire punctures tires and feet.</li>
-</ul>
-<p>The <a href="/blog/cardboard-baler-safety-training-guide/">baler safety and operator training guide</a> covers who may do what, and the training records to keep.</p>
+<h2>Single-loop, double-loop, and continuous wire</h2>
+<p>Single-loop and double-loop ties are different cut wire formats. Continuous wire for an automatic tier is sold in formats such as boxes or stems. Confirm the type and finish, not just the gauge. See <a href="/differences-single-loop-double-loop-bale-wire/">single-loop vs. double-loop bale wire</a> for a side-by-side comparison, or <a href="/blog/two-ram-baler-guide/">the two-ram guide</a> for context on automatic tying.</p>
 
 <h2>What to have ready when you order</h2>
 <ul>
-<li>Baler make and model, and whether it is vertical, manual-tie horizontal, auto-tie, or two-ram.</li>
-<li>The gauge and length from the manual, or from the label on your last bundle.</li>
-<li>Finished bale height, width, and depth if you do not have either.</li>
-<li>What you bale, and roughly how much a bale weighs.</li>
-<li>Bales per week and ties per bale, so the delivery interval matches your use.</li>
-<li>Where wire is delivered and stored, and whether there is a dock or forklift.</li>
+<li>Baler make and exact model. Include the tier model if it is separate.</li>
+<li>Wire specification from the manual, including type, gauge, finish and length or package format. A photo of the last bundle label can help Norton identify what you have been using.</li>
+<li>Material you bale, such as cardboard, film or PET. Note any recent material change or recurring tie failure.</li>
+<li>Approximate number of bales per week and the manufacturer-specified ties per bale, if applicable. For cut ties, multiply those two counts to estimate weekly use, then confirm how many ties come in a bundle.</li>
+<li>Delivery location or pickup preference.</li>
 </ul>
-<p>Norton carries single-loop ties from 10 to 21 feet in 10 to 14 gauge, along with double-loop ties and boxed and stem wire, and delivers on scheduled routes. You do not need to have bought the baler from us. Call <a href="tel:+16628387900">(662) 838-7900</a> or <a href="/request-a-quote/?interest=wire">request a wire quote</a>, and have the baler model handy.</p>`,
+<p>For example, eight bales a week at a manufacturer-specified five ties per bale would use 40 ties in a week. That is an inventory example, not a tie-count recommendation.</p>
+<p>If ties keep breaking or an automatic tier repeatedly misfeeds, do not guess at a longer tie or heavier gauge. Follow the machine manual and your facility’s procedures, and ask the manufacturer or a qualified <a href="/services/baler-service/">service technician</a> to check what is wrong.</p>
+<p>See Norton’s <a href="/balers-recycling/baling-wire/">baling wire product page</a> for wire types, then <a href="/request-a-quote/?interest=wire">request a wire quote</a> or call <a href="tel:+16628387900">(662) 838-7900</a> to confirm fit and current availability.</p>`,
     faqs: [
-      { q: 'What gauge wire is used for cardboard bales?', a: 'Vertical cardboard balers typically use 13 or 14 gauge ties. Manual-tie horizontal balers use about 11 to 13 gauge, and auto-tie and two-ram balers use about 10 to 12 gauge. Heavier bales and springy material need heavier wire. Check the baler manual for the gauge your machine is built to use.' },
-      { q: 'What length bale ties does a 60 inch baler use?', a: 'Most 60 inch vertical balers that make a bale 48 inches high and 30 inches deep use 14 foot ties. Machines with a deeper chamber need about 16 feet. The tie wraps the height and depth of the bale, not the 60 inch width, so measure those two dimensions before you order.' },
-      { q: 'What size baling wire does a 72 inch baler use?', a: 'Many 72 inch vertical balers use 16 to 17 foot ties, commonly in 13 gauge, though a shallower chamber can take 14 foot ties. Heavier bales may call for 12 gauge. Confirm both numbers in the manual, because chamber depth varies by brand.' },
-      { q: 'How do I calculate bale tie length?', a: 'Add the two bale dimensions the tie wraps, double the total, and add 12 to 18 inches for tying. For a bale 48 inches high and 30 inches deep, that is 156 inches plus at least 12, or 168 inches, which is a 14 foot tie. Round up when you fall between stocked lengths.' },
-      { q: 'Is 12 gauge baling wire stronger than 14 gauge?', a: 'Yes. A lower gauge number means thicker wire. Published break strengths for painted ties are about 650 pounds for 12 gauge and about 375 pounds for 14 gauge. Heavier wire is also stiffer to thread and twist, so use the gauge your baler and material call for.' },
-      { q: 'How many wires does it take to tie a cardboard bale?', a: 'Most vertical balers use four or five ties per bale, one for each set of slots in the platen and floor. Use every position the manual calls for. Skipping a tie puts more load on the others and is a common reason bales break.' },
-      { q: 'Why does my baling wire keep breaking?', a: 'The usual causes are wire that is too light, too few ties, an overfilled chamber, rust, or a tie that was kinked or overtwisted. Check the gauge, tie count, and full-bale mark first. If the wire matches the manual and still breaks, have the baler inspected.' },
-      { q: 'Does Norton deliver baling wire near Memphis?', a: 'Yes. Norton stocks single-loop and double-loop ties and boxed wire in Byhalia, Mississippi, and delivers on scheduled routes across Memphis, North Mississippi, and the Mid-South. You can order wire without having bought a baler from us. Call (662) 838-7900 with the make and model.' },
+      { q: 'What gauge wire is used for cardboard bales?', a: 'There is no single cardboard-baling gauge. Check the manufacturer specification for your exact baler model and cardboard application, including the type, finish and length or package format.' },
+      { q: 'What length bale ties does a 60 inch baler use?', a: 'It depends on the model and material. Harmony lists a 14-foot, 13-gauge tie for its M60CB. That example does not apply to every 60-inch baler.' },
+      { q: 'What size baling wire does a 72 inch baler use?', a: 'Harmony lists a 17-foot, 13-gauge tie for its M72HD. For another machine, use its own wire specification rather than transferring that size.' },
+      { q: 'Can I calculate the correct tie length from bale dimensions?', a: 'Do not use dimensions alone to order. The machine and tying system determine the wire specification. If the manual is missing, ask the manufacturer or send Norton the model and any previous wire label before ordering.' },
+      { q: 'Is 12-gauge baling wire stronger than 14-gauge wire?', a: 'Compare the published ratings for the exact products. Uline lists a higher break strength for its 12-gauge painted hand tie than its 14-gauge equivalent, but a gauge number alone is not a rating or a fit recommendation.' },
+      { q: 'How many ties do I need to order?', a: 'For cut ties, multiply your weekly bale count by the ties per bale specified by the manufacturer. Confirm the number of ties in each bundle before deciding how many bundles to order.' },
+      { q: 'Does Norton deliver baling wire near Memphis?', a: 'Norton offers regional wire delivery. Call (662) 838-7900 or request a quote with your ZIP code, machine model, and wire specification to check availability and delivery options.' },
     ],
   },
   // ------------------------------------------------------------------
