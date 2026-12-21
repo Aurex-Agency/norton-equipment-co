@@ -3,8 +3,8 @@ export const SEPTEMBER_POSTS = [
   {
     "slug": "commercial-baler-maintenance-checklist",
     "title": "Commercial Baler Maintenance Checklist: What to Check and When",
-    "seoTitle": "Commercial Baler Maintenance Checklist | Norton Equipment",
-    "metaDesc": "Use a commercial baler maintenance checklist to record operator observations, plan qualified technician inspections, and request preventive service from Norton.",
+    "seoTitle": "Baler Maintenance Checklist: Daily, Weekly & Technician Checks | Norton",
+    "metaDesc": "Baler maintenance checklist for vertical and horizontal balers: daily operator checks, a weekly review, technician inspections, and what sets the service interval.",
     "img": "baler-service",
     "imgAlt": "Commercial baler during a Norton Equipment service visit",
     "topic": "Baler maintenance",
