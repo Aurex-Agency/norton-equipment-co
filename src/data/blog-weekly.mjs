@@ -15,6 +15,90 @@ const PRICE_NOTE = '<p><em>About these numbers:</em> they are planning ranges dr
 
 export const WEEKLY_POSTS = [
   // ------------------------------------------------------------------
+  // 2026-12-21: baling wire gauge and length chart (backlog item 5; queries
+  // containing "wire" had 350 impressions in 28 days at position 35.9 with
+  // no clicks, 334 of them on the baling wire product page)
+  // ------------------------------------------------------------------
+  {
+    slug: 'baling-wire-gauge-chart',
+    title: 'Baling Wire Gauge and Length Chart: How to Choose the Right Bale Ties',
+    seoTitle: 'Baling Wire Gauge & Bale Tie Length Chart | Norton',
+    metaDesc: 'Compare baling wire gauges and model-specific tie length examples. Learn what to check in your baler manual and what to send Norton for a wire quote.',
+    date: '2026-12-21',
+    readMins: 5,
+    img: 'baling-wire',
+    imgAlt: 'A twisted steel wire tie holding a compressed cardboard bale',
+    topic: 'Baling wire',
+    excerpt: 'Compare published wire specifications, see why tie length varies by machine, and get the details ready for your next order.',
+    answer: 'Choose baling wire from the specification for your exact baler model and material. For cut ties, confirm the type, gauge, finish and length. For a machine with an automatic tier, confirm the continuous wire specification and package format. The examples on this page are specific to their sources, not universal sizes or a list of current Norton stock.',
+    cta: {
+      title: 'Need a baling wire quote?',
+      text: 'Send Norton your baler make and model, the wire spec you have, and what you bale. Ask us to confirm fit, availability, and delivery options before ordering.',
+      intent: 'wire',
+      label: 'Request a baling wire quote',
+    },
+    related: [
+      { href: '/balers-recycling/baling-wire/', label: 'Baling wire and bale ties' },
+      { href: '/balers-recycling/vertical-balers/', label: 'Vertical balers' },
+      { href: '/balers-recycling/horizontal-balers/', label: 'Horizontal balers' },
+      { href: '/services/baler-service/', label: 'Baler service and repair' },
+      { href: '/differences-single-loop-double-loop-bale-wire/', label: 'Single-loop vs. double-loop wire' },
+      { href: '/cardboard-bale-weight/', label: 'Cardboard bale weights' },
+    ],
+    sourcesTitle: 'Where these examples come from',
+    sourcesIntro: 'Use the current manual or manufacturer guidance for your exact machine. These references are examples, not a substitute for its specification:',
+    sources: [
+      { url: 'https://www.uline.com/BL_8971/Baling-Wire', label: 'Uline baling wire catalog: product format, gauge, and published break strength' },
+      { url: 'https://harmony1.com/baling-wire/', label: 'Harmony Enterprises baling wire reference guide by model' },
+    ],
+    body: `<h2>What size baling wire should I order?</h2>
+<p>Start with the make and model on the baler, not the width in its name. Look up the wire specification for that exact machine and the material you bale. If the label on your last bundle differs from the manual, or you do not have the manual, ask the manufacturer or <a href="/request-a-quote/?interest=wire">send Norton the model and the label</a> before reordering. Do not size a tie by measuring a bale alone.</p>
+<p>On a cut tie, confirm the tie type, gauge, finish and length. On an auto-tie machine, check the specification for the tier and how the continuous wire is packaged. A cut-to-length tie and a box or stem of continuous wire are not interchangeable.</p>
+
+<h2>Baling wire gauge chart: published supplier examples</h2>
+<p>A lower gauge number generally means thicker wire within the same wire gauge system. That does not tell you the strength or fit on its own. Here are Uline catalog examples. The numbers are published break strengths for the products listed, not lifting ratings or Norton specifications.</p>
+${table('Uline single-loop hand-tie wire examples', ['Gauge', 'Painted tie break strength', 'Galvanized tie break strength'], [
+  ['14 gauge', '375 pounds', '450 pounds'],
+  ['13 gauge', '500 pounds', '575 pounds'],
+  ['12 gauge', '650 pounds', '725 pounds'],
+  ['11 gauge', '850 pounds', '925 pounds'],
+])}
+<p>Uline lists automatic wire separately. For instance, its 12-gauge boxed wire is listed at 630 pounds, not the 650 or 725 pounds shown for its 12-gauge hand ties. Check the specification for the exact product and never use a bale tie as a lifting point.</p>
+
+<h2>Bale tie lengths: examples by exact baler model</h2>
+<p>Harmony publishes these wire pairings for its machines. The examples explain why width alone is not a reliable way to buy wire. Do not apply them to another make or model, or assume any example is in stock at Norton.</p>
+${table('Selected Harmony manufacturer examples', ['Harmony baler model', 'Published tie length', 'Published gauge'], [
+  ['M30STD and M42HD', '9.5 feet', '14 gauge'],
+  ['M60CB', '14 feet', '13 gauge'],
+  ['M72HD', '17 feet', '13 gauge'],
+])}
+<p>Material can matter even on the same machine: Harmony lists different wire for cardboard and PET on its S60XDRC. Use the manufacturer’s recommendation for both your model and material. If a recycler specifies “mill size,” ask it about the finished bale it accepts, but use the machine manufacturer’s guidance for the wire. The <a href="/cardboard-bale-weight/">bale weight guide</a> and <a href="/blog/recycler-requirements-before-buying-baler/">recycler requirements guide</a> explain what to ask the recycler.</p>
+
+<h2>Single-loop, double-loop, and continuous wire</h2>
+<p>Single-loop and double-loop ties are different cut wire formats. Continuous wire for an automatic tier is sold in formats such as boxes or stems. Confirm the type and finish, not just the gauge. See <a href="/differences-single-loop-double-loop-bale-wire/">single-loop vs. double-loop bale wire</a> for a side-by-side comparison, or <a href="/blog/two-ram-baler-guide/">the two-ram guide</a> for context on automatic tying.</p>
+
+<h2>What to have ready when you order</h2>
+<ul>
+<li>Baler make and exact model. Include the tier model if it is separate.</li>
+<li>Wire specification from the manual, including type, gauge, finish and length or package format. A photo of the last bundle label can help Norton identify what you have been using.</li>
+<li>Material you bale, such as cardboard, film or PET. Note any recent material change or recurring tie failure.</li>
+<li>Approximate number of bales per week and the manufacturer-specified ties per bale, if applicable. For cut ties, multiply those two counts to estimate weekly use, then confirm how many ties come in a bundle.</li>
+<li>Delivery location or pickup preference.</li>
+</ul>
+<p>For example, eight bales a week at a manufacturer-specified five ties per bale would use 40 ties in a week. That is an inventory example, not a tie-count recommendation.</p>
+<p>If ties keep breaking or an automatic tier repeatedly misfeeds, do not guess at a longer tie or heavier gauge. Follow the machine manual and your facility’s procedures, and ask the manufacturer or a qualified <a href="/services/baler-service/">service technician</a> to check what is wrong.</p>
+<p>See Norton’s <a href="/balers-recycling/baling-wire/">baling wire product page</a> for wire types, then <a href="/request-a-quote/?interest=wire">request a wire quote</a> or call <a href="tel:+16628387900">(662) 838-7900</a> to confirm fit and current availability.</p>`,
+    faqs: [
+      { q: 'What gauge wire is used for cardboard bales?', a: 'There is no single cardboard-baling gauge. Check the manufacturer specification for your exact baler model and cardboard application, including the type, finish and length or package format.' },
+      { q: 'What length bale ties does a 60 inch baler use?', a: 'It depends on the model and material. Harmony lists a 14-foot, 13-gauge tie for its M60CB. That example does not apply to every 60-inch baler.' },
+      { q: 'What size baling wire does a 72 inch baler use?', a: 'Harmony lists a 17-foot, 13-gauge tie for its M72HD. For another machine, use its own wire specification rather than transferring that size.' },
+      { q: 'Can I calculate the correct tie length from bale dimensions?', a: 'Do not use dimensions alone to order. The machine and tying system determine the wire specification. If the manual is missing, ask the manufacturer or send Norton the model and any previous wire label before ordering.' },
+      { q: 'Is 12-gauge baling wire stronger than 14-gauge wire?', a: 'Compare the published ratings for the exact products. Uline lists a higher break strength for its 12-gauge painted hand tie than its 14-gauge equivalent, but a gauge number alone is not a rating or a fit recommendation.' },
+      { q: 'How many ties do I need to order?', a: 'For cut ties, multiply your weekly bale count by the ties per bale specified by the manufacturer. Confirm the number of ties in each bundle before deciding how many bundles to order.' },
+      { q: 'Does Norton deliver baling wire near Memphis?', a: 'Norton offers regional wire delivery. Call (662) 838-7900 or request a quote with your ZIP code, machine model, and wire specification to check availability and delivery options.' },
+    ],
+  },
+  // ------------------------------------------------------------------
   // 2026-12-14: compactor safety training guide (backlog item 2; compactor
   // safety training / cardboard compactor safety / how to use a cardboard
   // compactor had 126 impressions in 28 days at positions 12 to 46, and
@@ -655,13 +739,13 @@ export const WEEKLY_UPDATES = {};
 // date of that change, for sitemap lastmod. Example:
 //   ['balers-recycling/vertical-balers/index.html', '2026-11-23']
 export const WEEKLY_UPDATED_PAGES = new Map([
-  ['balers-recycling/vertical-balers/index.html', '2026-11-23'],
+  ['balers-recycling/vertical-balers/index.html', '2026-12-21'],
   ['balers-recycling/refurbished-balers/index.html', '2026-11-23'],
   ['services/baler-service/index.html', '2026-12-02'],
   ['brands/max-pak/index.html', '2026-11-23'],
-  ['index.html', '2026-12-14'],
-  ['blog/index.html', '2026-12-14'],
-  ['balers-recycling/two-ram-balers/index.html', '2026-12-07'],
+  ['index.html', '2026-12-21'],
+  ['blog/index.html', '2026-12-21'],
+  ['balers-recycling/two-ram-balers/index.html', '2026-12-21'],
   ['balers-recycling/horizontal-balers/index.html', '2026-12-07'],
   ['cardboard-bale-weight/index.html', '2026-12-07'],
   ['services/index.html', '2026-11-30'],
@@ -671,4 +755,7 @@ export const WEEKLY_UPDATED_PAGES = new Map([
   ['blog/commercial-baler-troubleshooting/index.html', '2026-12-14'],
   ['balers-recycling/used-balers/index.html', '2026-11-30'],
   ['trash-compactors/stationary/index.html', '2026-11-30'],
+  ['balers-recycling/baling-wire/index.html', '2026-12-21'],
+  ['blog/commercial-baler-maintenance-checklist/index.html', '2026-12-21'],
+  ['differences-single-loop-double-loop-bale-wire/index.html', '2026-12-21'],
 ]);
