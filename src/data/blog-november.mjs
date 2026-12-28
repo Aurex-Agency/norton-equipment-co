@@ -462,8 +462,8 @@ ${table('Vertical versus horizontal balers', ['Factor', 'Vertical baler', 'Horiz
   {
     slug: 'how-much-does-a-baler-cost',
     title: 'How Much Does a Cardboard Baler Cost? Vertical, Horizontal, Used, and Refurbished, With What a Bale Pays Back',
-    seoTitle: 'How Much Does a Cardboard Baler Cost? 2026 Price Guide | Norton',
-    metaDesc: 'Cardboard baler prices by size and type, new versus refurbished versus used, installation and wire costs, and a payback example from bales per week and current OCC prices.',
+    seoTitle: 'Cardboard Baler Price: 2026 Cost Guide, New vs Used | Norton',
+    metaDesc: 'Cardboard baler prices for 2026: new, refurbished, and used vertical and horizontal balers, installation and wire costs, and a payback example.',
     date: '2026-11-16',
     readMins: 11,
     img: 'n-vertical-balers',

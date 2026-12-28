@@ -215,12 +215,13 @@ export const POSTS = [
     slug: 'self-contained-vs-stationary-compactors',
     img: 'compactor-green',
     title: 'Self-Contained vs. Stationary Compactors: Which One Do You Need?',
+    seoTitle: 'Self-Contained vs Stationary Compactors: Which One? | Norton',
     date: '2026-07-07',
     readMins: 6,
     excerpt:
       'The single most common compactor question, answered properly: how the two machines differ, why wet waste settles the argument, and what each costs to run: industry by industry.',
     metaDesc:
-      'Self-contained vs stationary compactors explained: wet waste vs dry waste, cost differences, hauling logistics, and which industries need which machine. From Norton Equipment, Mid-South compactor specialists.',
+      'Self-contained vs stationary compactors: a sealed self-contained unit handles wet waste, a stationary one suits dry. Compare cost, hauling, and industries.',
     body: `
 <p>Two machines dominate the commercial compactor market, and choosing between them is the most common question we get at Norton Equipment. The good news: the answer is usually decided by one property of your trash, whether it is wet.</p>
 
