@@ -15,7 +15,141 @@ const PRICE_NOTE = '<p><em>About these numbers:</em> they are planning ranges dr
 
 export const WEEKLY_POSTS = [
   // ------------------------------------------------------------------
-  // 2026-12-21: baling wire gauge and length chart (backlog item 5; queries
+  // 2026-12-28: how to sell baled cardboard (backlog item 4; "how much is a
+  // bale of cardboard worth" and its variants had about 50 impressions in 28
+  // days at positions 15 to 27, and no page on the site is built for
+  // selling bales; supports the baler cost and bale weight guides)
+  // ------------------------------------------------------------------
+  {
+    slug: 'how-to-sell-baled-cardboard',
+    title: 'How to Sell Baled Cardboard: Finding a Buyer, Bale Grades, and What Recyclers Pay',
+    seoTitle: 'How to Sell Baled Cardboard: Buyers, Grades, Prices | Norton',
+    metaDesc: 'How to sell baled cardboard: who buys OCC bales, the grades and bale specs they want, what a bale is worth in 2026, and how to set up a pickup.',
+    date: '2026-12-28',
+    readMins: 9,
+    img: 'bale-stacks',
+    imgAlt: 'Wire-tied bales of corrugated cardboard stacked outdoors and waiting for pickup',
+    topic: 'Selling cardboard',
+    excerpt: 'Who buys baled cardboard, what grades and bale specifications they ask for, what a bale is worth against published OCC prices, and the questions to settle before the first pickup.',
+    answer: 'Baled cardboard (OCC, old corrugated containers) is bought by local recyclers and scrap yards, by haulers through their recycling programs, by brokers, and by paper mills that take full trailer loads. Published national averages for baled OCC ran roughly $60 to $100 a ton through 2026, so a 1,000 pound bale is worth about $30 to $50 at a mill price. A business selling a few bales a week to a local buyer is usually paid less, and sometimes the trade is free pickup instead of cash. Clean, dry, mill-size bales and a written agreement get the best terms.',
+    cta: {
+      title: 'Want bales your buyer will take?',
+      text: 'Tell Norton how much cardboard you generate and what your recycler asks for. We will recommend a baler size that makes that bale, new or refurbished, installed and serviced.',
+      intent: 'baler',
+      label: 'Get a baler recommendation',
+    },
+    related: [
+      { href: '/balers-recycling/', label: 'Balers and recycling equipment' },
+      { href: '/balers-recycling/vertical-balers/', label: 'Vertical balers' },
+      { href: '/balers-recycling/horizontal-balers/', label: 'Horizontal balers' },
+      { href: '/cardboard-bale-weight/', label: 'Cardboard bale weights' },
+      { href: '/blog/how-much-does-a-baler-cost/', label: 'How much does a cardboard baler cost?' },
+      { href: '/blog/recycler-requirements-before-buying-baler/', label: 'Questions to ask your recycler' },
+    ],
+    sourcesTitle: 'Where these figures come from',
+    sourcesIntro: 'Commodity prices change monthly and differ by region. Use these sources for context, and use a written quote from your own buyer for any decision:',
+    sources: [
+      { url: 'https://www.recyclingtoday.com/', label: 'Recycling Today, recovered paper and OCC market coverage' },
+      { url: 'https://www.epa.gov/facts-and-figures-about-materials-waste-and-recycling/paper-and-paperboard-material-specific-data', label: 'U.S. EPA, Paper and paperboard: material-specific data (corrugated box recycling rate)' },
+      { url: 'https://www.recycledmaterials.org/', label: 'Recycled Materials Association (ReMA, formerly ISRI), publisher of the industry scrap specifications for paper stock grades' },
+      { url: 'https://www.dol.gov/agencies/whd/fact-sheets/57-flsa-balers', label: 'U.S. Department of Labor, Fact Sheet #57: balers and compactors and workers under 18' },
+    ],
+    body: `<h2>Can you sell baled cardboard?</h2>
+<p>Yes. Corrugated cardboard is one of the most recycled packaging materials in the country: the EPA reports that corrugated boxes were recycled at a rate of about 96 percent in 2018. Paper mills need that fiber to make new linerboard and boxes, and loose cardboard is expensive to move, so the trade runs on bales. Once you bale, your cardboard stops being trash you pay to haul and becomes a commodity someone may pay you for, or at least collect for free.</p>
+<p>Whether it pays, and how much, comes down to four things: who you sell to, how much you have, how clean it is, and whether your bales match what the buyer wants. This guide works through each one. If you are still deciding whether to bale at all, start with <a href="/blog/baler-vs-compactor/">baler versus compactor</a> and the <a href="/blog/how-much-does-a-baler-cost/">baler cost guide</a>.</p>
+
+<h2>Who buys baled cardboard?</h2>
+<p>There are four kinds of buyer. Most small and mid-size businesses sell to the first two. Mill pricing is only realistic once you fill trailers on a regular schedule.</p>
+${table('Who buys baled cardboard and what each expects', ['Buyer', 'What they usually want', 'How they usually pay', 'Best fit'], [
+  ['Local recycler or scrap yard', 'Dry bales in any reasonable size, a minimum number of bales per pickup, or drop-off at their scale', 'A per-ton price on scale weight, or free pickup in place of payment', 'Stores and small sites producing a few bales a week'],
+  ['Your waste hauler’s recycling program', 'Bales or loose cardboard in a recycling container, collected with your trash service', 'A rebate, a lower recycling charge, or no charge for the cardboard pull', 'Sites that want one vendor and a simple invoice'],
+  ['Broker', 'Enough volume to combine with other generators into truckloads', 'A per-ton price tied to a market index, less the broker’s margin and freight', 'Multi-site retailers and mid-size warehouses'],
+  ['Paper mill or mill-direct program', 'Full trailer loads of uniform, mill-size bales that meet the grade specification', 'Mill price per ton, with deductions for moisture or contamination', 'Distribution centers and plants running horizontal or two-ram balers'],
+])}
+<p>Call more than one buyer. Prices and terms differ more between local buyers than most people expect, and the one your hauler offers by default is not always the best deal. Before you choose a baler, the <a href="/blog/recycler-requirements-before-buying-baler/">questions to ask your recycler</a> guide lists what to confirm so the machine and the buyer fit each other.</p>
+
+<h2>What is a bale of cardboard worth?</h2>
+<p>Recyclers and mills buy OCC by the ton. Published national averages for baled OCC moved through a wide range during 2026, roughly $60 to $100 a ton depending on the month and region, after several years of swings in both directions. Recycling Today and the trade price services report these figures monthly.</p>
+<p>Two cautions before you multiply. The published figure is a mill price for truckload quantities of mill-size bales delivered to the mill. A local buyer picking up a handful of bales from one site pays less, because it carries the freight, the handling, and the market risk. And the price you get today can change next quarter, so do not build a budget on the best month of the year.</p>
+${table('What a cardboard bale is worth at published mill reference prices (2026 planning ranges)', ['Baler and bale', 'Typical bale weight', 'At $60 a ton', 'At $100 a ton'], [
+  ['60 inch vertical baler', 'About 600 to 1,000 pounds', 'About $18 to $30', 'About $30 to $50'],
+  ['72 inch high-density vertical, mill-size', 'About 750 to 1,100 pounds', 'About $23 to $33', 'About $38 to $55'],
+  ['Auto-tie horizontal baler', 'About 1,000 to 1,800 pounds', 'About $30 to $54', 'About $50 to $90'],
+])}
+<p>These are reference values, not what a buyer will pay you. Bale weights come from the <a href="/cardboard-bale-weight/">cardboard bale weight guide</a>; your own bales depend on the machine, the cardboard, and how full the chamber is when it is tied. A local buyer’s price for a few bales from one site is usually below the mill reference, and sometimes the deal is free pickup with no payment.</p>
+
+<h2>Grades: what makes a bale worth more or less</h2>
+<p>Paper stock is sold by grade. The industry scrap specifications published by the Recycled Materials Association (formerly ISRI) define grades for corrugated containers, double-sorted corrugated, and new corrugated cuttings, among others. Most businesses produce ordinary OCC from boxes received. Box plants and converters that generate clean new cuttings can sell a higher grade.</p>
+<p>Within a grade, the buyer pays for fiber and deducts for anything else. These are the usual reasons a bale is marked down or refused:</p>
+<ul>
+<li><strong>Moisture.</strong> Wet bales weigh more but contain less fiber, and mills deduct for excess moisture or reject soaked loads. Store bales under cover and off standing water.</li>
+<li><strong>Wax-coated and treated boxes.</strong> Waxed produce and meat boxes do not repulp like ordinary corrugated. Keep them out unless your buyer says it accepts them.</li>
+<li><strong>Food and grease.</strong> Food-soiled cardboard contaminates the bale. Pizza boxes and greasy liners belong in the trash stream.</li>
+<li><strong>Plastic, foam, and strapping.</strong> Stretch film, foam blocks, packing peanuts, and plastic strapping are contaminants in an OCC bale. Some buyers take film as a separate baled commodity; ask before mixing.</li>
+<li><strong>Trash.</strong> Paper cups, gloves, and floor sweepings in a cardboard bale are the fastest way to lose a buyer.</li>
+</ul>
+<p>The cleanest programs put a sign on the baler listing what goes in and what does not, and make it the trained operator’s job to check each armful of cardboard before it is loaded. Once material is in the chamber, it stays there; nobody reaches in to retrieve it.</p>
+
+<h2>Bale size, weight, and wire</h2>
+<p>Ask your buyer what bale it wants before you buy a baler or change one. Three things matter:</p>
+<ul>
+<li><strong>Size and weight.</strong> A buyer loading trailers wants bales heavy enough to fill a trailer to its weight limit. “Mill-size” usually means bales from a 72 inch high-density vertical or a horizontal baler, but the buyer’s own definition is the one that counts.</li>
+<li><strong>Uniformity.</strong> Bales that are the same size stack and ship efficiently. Half-full bales tied to clear the chamber at the end of a shift cost the buyer handling.</li>
+<li><strong>Ties.</strong> Use the wire specified for your baler model and material, tied the way the manual describes. Broken ties on a forklift turn a bale back into loose cardboard. The <a href="/blog/baling-wire-gauge-chart/">baling wire gauge and length guide</a> explains how to order the right wire, and Norton delivers <a href="/balers-recycling/baling-wire/">baling wire and bale ties</a> across the Mid-South.</li>
+</ul>
+<p>A store producing a few bales a week is usually well served by a 60 inch <a href="/balers-recycling/vertical-balers/">vertical baler</a>. A site selling by the trailer, or a buyer that pays a mill price only for heavier bales, points to a 72 inch high-density vertical or a <a href="/balers-recycling/horizontal-balers/">horizontal baler</a>. The <a href="/blog/vertical-baler-buyers-guide/">vertical baler buyer’s guide</a> covers the size decision.</p>
+
+<h2>How to set up a cardboard sale, step by step</h2>
+<ol>
+<li><strong>Measure what you have.</strong> Count bales a week for a month, or estimate from the dumpster pulls you pay for now. Weigh a few bales if you can. Note seasonal peaks; a retailer can double its cardboard in the fourth quarter, as the <a href="/blog/retail-seasonal-cardboard-plan/">seasonal cardboard plan</a> explains.</li>
+<li><strong>Call at least three buyers.</strong> A local recycler, your hauler, and a broker or a second recycler. Give each the same numbers: material, bales per week, bale size and weight, and how the bales are stored.</li>
+<li><strong>Get the terms in writing.</strong> Price basis (fixed, or tied to an index and adjusted monthly), minimum pickup quantity, pickup schedule, who supplies a trailer or container, payment terms, and what happens to a contaminated or wet load.</li>
+<li><strong>Plan storage and loading.</strong> Bales wait somewhere dry, with forklift access and a clear path to the dock. Count how many bales accumulate between pickups and make sure the space holds them.</li>
+<li><strong>Keep the scale tickets.</strong> Payment is usually by scale weight at the buyer’s yard. Match tickets against your own bale counts so you notice if weights or payments drift.</li>
+<li><strong>Review twice a year.</strong> Markets move. If your volume has grown or prices have changed, ask for a new quote rather than renewing on old terms.</li>
+</ol>
+
+<h2>Questions to ask a cardboard buyer</h2>
+<ul>
+<li>Do you pay per ton, and is that price fixed or adjusted monthly to an index?</li>
+<li>How many bales do you need for a pickup, and how often will you come?</li>
+<li>What bale size and weight do you want, and do you accept bales from a vertical baler?</li>
+<li>What do you deduct for, and what makes you reject a load?</li>
+<li>Do you supply a trailer or container, and is there a charge for it?</li>
+<li>Do you also take film, mixed paper, or other materials, baled separately?</li>
+<li>How and when do you pay, and do I receive the scale tickets?</li>
+</ul>
+
+<h2>A hypothetical example: what selling bales is worth to one store</h2>
+<p>The figures below are a hypothetical illustration built on the same assumptions as the <a href="/blog/how-much-does-a-baler-cost/">baler cost guide</a>, not a Norton customer or a quote.</p>
+<p>A grocery store bales its cardboard on a 60 inch vertical baler and makes about eight 700 pound bales a week, roughly 2.8 tons a week or 12 tons a month.</p>
+${table('Hypothetical monthly value of 12 tons of baled OCC', ['Arrangement', 'What the store receives', 'Monthly value'], [
+  ['Local buyer pays $40 a ton for picked-up bales', 'Cash, on scale weight', 'About $480'],
+  ['Hauler collects bales at no charge', 'Free pickup, no payment', '$0, but no cardboard pull charges'],
+  ['Mill reference price of $60 to $100 a ton', 'Only if the store could ship truckloads of mill-size bales', 'About $720 to $1,200 (reference only)'],
+])}
+<p>Notice where the money really is. For a single store the bigger number is usually the dumpster pulls it no longer pays for, not the check for the cardboard. In the cost guide’s example those pulls ran about $1,235 a month. Treat the bale revenue as a bonus that improves the payback, and get a written price before counting on it.</p>
+
+<h2>Is it worth buying a baler just to sell cardboard?</h2>
+<p>Rarely on bale revenue alone, and often once you add the avoided hauling. A business with a dumpster full of loose cardboard several times a week is paying to move air. Baling it cuts those pulls, frees dock space, and turns the cardboard into something a recycler will collect, usually at no charge and sometimes for a payment. A <a href="/balers-recycling/refurbished-balers/">refurbished baler</a> from Norton’s shop costs roughly half the cost of new and carries a shop warranty, which shortens the payback further. A used baler sold as-is costs less again but comes with no warranty.</p>
+<p>If you are not sure the volume is there, a <a href="/services/waste-stream-consultations/">waste stream consultation</a> starts with what you throw away now and works out whether baling, compacting, or both makes sense.</p>
+
+<h2>Keep baling safe while you sell more of it</h2>
+<p>Selling cardboard tends to increase how much a site bales, which means more people near the machine. Follow the manufacturer’s manual and your facility’s written procedures. Operators load, cycle, tie, and eject; they never reach into the chamber and never bypass an interlock. Jams are cleared only by an authorized person after the machine is locked out under OSHA 29 CFR 1910.147, and the machine’s guards stay in place under 29 CFR 1910.212. Federal child labor rules in 29 CFR 570.63 bar anyone under 18 from operating or unloading a baler; 16 and 17 year olds may only load one that meets ANSI Z245.5 and the other conditions in the rule. The <a href="/blog/cardboard-baler-safety-training-guide/">baler safety and operator training guide</a> covers training and records in full.</p>
+
+<h2>Where Norton fits</h2>
+<p>Norton helps with the equipment that makes a saleable bale. We sell new and refurbished balers sized to the bale your buyer wants, install them, deliver wire, and keep them running with <a href="/services/baler-service/">baler service and repair</a> for every major brand. Ask your recycler what it pays and what it needs, then call <a href="tel:+16628387900">(662) 838-7900</a> or <a href="/request-a-quote/?interest=baler">tell us about your cardboard</a> and we will recommend a machine that makes that bale.</p>`,
+    faqs: [
+      { q: 'Who buys baled cardboard?', a: 'Local recyclers and scrap yards, waste haulers through their recycling programs, brokers who combine loads from several businesses, and paper mills that buy full trailer loads. Small and mid-size businesses usually sell to a local recycler or their hauler.' },
+      { q: 'How much is a bale of cardboard worth?', a: 'Published national averages for baled OCC ran roughly $60 to $100 a ton through 2026, so a 1,000 pound bale is worth about $30 to $50 at a mill price. A local buyer collecting a few bales from one site usually pays less, and sometimes the trade is free pickup instead of payment.' },
+      { q: 'How many bales do I need before a recycler will pick up?', a: 'It depends on the buyer. Local recyclers often set a minimum number of bales per pickup, and mills and brokers think in full trailer loads. Ask each buyer for its minimum and schedule, then make sure you have dry storage for the bales that build up between pickups.' },
+      { q: 'What lowers the price of baled cardboard?', a: 'Moisture, wax-coated boxes, food and grease, plastic film, foam, strapping, and general trash. Buyers deduct for contamination and may reject a wet or dirty load, so store bales under cover and keep anything that is not clean corrugated out of the baler.' },
+      { q: 'Do I need a mill-size bale to sell cardboard?', a: 'Not to sell it locally. Many local buyers accept bales from a 60 inch vertical baler. Mill pricing usually requires heavier, uniform bales from a 72 inch high-density vertical or a horizontal baler, shipped by the trailer load. Ask your buyer what it accepts before choosing a machine.' },
+      { q: 'Should I sell cardboard through my waste hauler?', a: 'It is the simplest option and can be a good one, but compare it. Get the same numbers to a local recycler and a broker, and compare the written terms: price per ton or rebate, pickup schedule, container charges, and payment.' },
+    ],
+  },
+  // ------------------------------------------------------------------
+  // 2026-12-21:baling wire gauge and length chart (backlog item 5; queries
   // containing "wire" had 350 impressions in 28 days at position 35.9 with
   // no clicks, 334 of them on the baling wire product page)
   // ------------------------------------------------------------------
@@ -739,12 +873,15 @@ export const WEEKLY_UPDATES = {};
 // date of that change, for sitemap lastmod. Example:
 //   ['balers-recycling/vertical-balers/index.html', '2026-11-23']
 export const WEEKLY_UPDATED_PAGES = new Map([
-  ['balers-recycling/vertical-balers/index.html', '2026-12-21'],
+  ['balers-recycling/vertical-balers/index.html', '2026-12-28'],
+  ['balers-recycling/index.html', '2026-12-28'],
+  ['blog/how-much-does-a-baler-cost/index.html', '2026-12-28'],
+  ['blog/self-contained-vs-stationary-compactors/index.html', '2026-12-28'],
   ['balers-recycling/refurbished-balers/index.html', '2026-11-23'],
   ['services/baler-service/index.html', '2026-12-02'],
   ['brands/max-pak/index.html', '2026-11-23'],
-  ['index.html', '2026-12-21'],
-  ['blog/index.html', '2026-12-21'],
+  ['index.html', '2026-12-28'],
+  ['blog/index.html', '2026-12-28'],
   ['balers-recycling/two-ram-balers/index.html', '2026-12-21'],
   ['balers-recycling/horizontal-balers/index.html', '2026-12-07'],
   ['cardboard-bale-weight/index.html', '2026-12-07'],
